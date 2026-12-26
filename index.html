@@ -7,12 +7,12 @@
     <title>Berkay Kulak | Senior Software Engineer</title>
     <meta
       name="description"
-      content="Backend and full-stack engineering portfolio. Explore my work on SAP integration, pricing, AI orchestration and cloud applications at Ford Otosan and beyond."
+      content="Berkay Kulak, Senior Software Engineer. Explore my work in insurance, automotive systems, industrial operations and CRM, from system design to automated testing."
     />
     <meta property="og:title" content="Berkay Kulak | Senior Software Engineer" />
     <meta
       property="og:description"
-      content="Backend and full-stack engineering portfolio. Explore my work on SAP integration, pricing, AI orchestration and cloud applications at Ford Otosan and beyond."
+      content="Berkay Kulak, Senior Software Engineer. Explore my work in insurance, automotive systems, industrial operations and CRM, from system design to automated testing."
     />
     <meta property="og:type" content="website" />
     <link rel="canonical" href="https://berkaykulak.github.io/" />
@@ -38,6 +38,12 @@
           "https://medium.com/@BerkayKulak"
         ],
         "knowsAbout": [
+          "Insurance software",
+          "Automotive software",
+          "Industrial systems",
+          "Customer relationship management",
+          "Test automation",
+          "Model Context Protocol",
           "C#",
           ".NET",
           "Azure",
@@ -202,8 +208,9 @@
             <h1>Berkay Kulak<span>.</span></h1>
             <p class="role-title">Senior Software Engineer</p>
             <p class="about">
-              I build .NET services for procurement and manufacturing at Ford Otosan. I lead SAP integration and
-              design AI workflows that let teams trace pricing discrepancies back to source records.
+              My work spans insurance, automotive systems, industrial operations and CRM. I separate business
+              rules from infrastructure and use automated tests to keep critical workflows reliable as
+              requirements change.
             </p>
             <div class="cta">
               <a class="button" href="Berkay-Kulak-Resume.pdf" download="Berkay-Kulak-Resume.pdf"
@@ -315,7 +322,7 @@
           </button>
         </div>
         <div class="timeline">
-          <details class="job" open>
+          <details class="job" id="ford-otosan" open>
             <summary>
               <span class="date">Dec 2024 – Present</span
               ><span class="role"
@@ -337,6 +344,12 @@
               ></span>
             </summary>
             <div class="job-text">
+              <p>
+                I build software for raw material management, production and procurement in the automotive
+                industry. I help buyers <a class="inline-link" href="#project-1">trace material costs</a> and
+                connect our financial systems to SAP.
+              </p>
+              <h3>Purchasing, production and SAP integration</h3>
               <ul>
                 <li>
                   I lead engineering for <strong>SAP-FO Türkiye</strong>. I work with business teams and
@@ -344,43 +357,95 @@
                   succeed together and guide the team through the .NET integration.
                 </li>
                 <li>
-                  We cut end-to-end integration testing time by <strong>about 85%</strong>. I ran agent skills
-                  manually to measure coverage and turn test runs into results the team could verify.
+                  For MEGA AI, I led the design of <a class="inline-link" href="#ai">CORTEX</a>. Procurement
+                  teams use it to check AI explanations of price differences against the underlying records.
                 </li>
                 <li>
-                  For MEGA AI, I led the design of <a class="inline-link" href="#ai">CORTEX</a>, a system that
-                  helps business teams check pricing discrepancies against source records.
+                  I modernize .NET Framework 4.8 and PL/SQL applications, build React interfaces and develop
+                  REST APIs, including ASP.NET MVC endpoints for RAM partners. I review pull requests and mentor
+                  developers on our Agile/Scrum team.
+                </li>
+              </ul>
+              <h3>Automated testing and application security</h3>
+              <ul>
+                <li>
+                  I wrote <strong>about 10,000 unit tests</strong> with xUnit and Moq, raising the project’s
+                  test coverage <strong>from 0.02% to 99.5%</strong>. I also write Playwright tests that run
+                  automatically to check end-to-end browser workflows.
                 </li>
                 <li>
-                  I modernize procurement and raw material applications built on .NET Framework 4.8 and PL/SQL.
-                  I build REST APIs, including ASP.NET MVC endpoints for RAM partners, and develop React
-                  interfaces. I mentor engineers and review pull requests on our Agile/Scrum team.
+                  On SAP-FO, we cut end-to-end integration testing time by <strong>about 85%</strong>. I ran
+                  agent skills manually to measure coverage and produce results the team could verify.
                 </li>
                 <li>
-                  I split reads and writes with CQRS and a custom C# mediator. I used Redis for frequent Oracle
-                  lookups and RabbitMQ with MassTransit for event-driven messaging. I manage long-running work
-                  with Hangfire and schedule batch jobs with Control-M.
+                  Our team reduced a backlog of more than 5,000 SonarQube maintainability findings to nearly
+                  zero. I worked with penetration testers to resolve 500 security findings and verified the
+                  fixes in Checkmarx. We also reported a security issue to the framework team.
+                </li>
+              </ul>
+              <h3 id="agent-skills">A library of reusable agent skills</h3>
+              <p>
+                I created these skills to handle recurring development tasks. For example, I can start with a
+                SonarQube finding, identify the behavior that needs a test and review the test an agent writes.
+                I’ve found that I can complete these tasks <strong>about twice as fast</strong> with fewer
+                errors.
+              </p>
+              <ol class="skill-library">
+                <li>Analyze SonarQube findings and write unit tests</li>
+                <li>Review Checkmarx scans and fix vulnerabilities</li>
+                <li>Generate technical documentation in Confluence</li>
+                <li>Analyze database performance</li>
+                <li>Validate pull requests with PR Validator</li>
+                <li>Plan work and map dependencies with Technical Refinement Chief</li>
+                <li>Define a test strategy</li>
+                <li>Analyze service integrations</li>
+                <li>Orchestrate AI workflows</li>
+                <li>Plan legacy code changes with Modernization Agent</li>
+              </ol>
+              <h3>Backend architecture and performance</h3>
+              <ul>
+                <li>
+                  Our team built two in-house C# libraries. A mediator routes commands and queries to their
+                  handlers, and our object mapper replaces AutoMapper to reduce licensing costs. I used the
+                  mediator to separate reads and writes with CQRS.
                 </li>
                 <li>
-                  PL/SQL tuning, caching and batch processing changes increased query speed by
+                  I cached frequent Oracle lookups in Redis and used RabbitMQ with MassTransit for event-driven
+                  messaging. I run background jobs with Hangfire and schedule batch processing with Control-M.
+                </li>
+                <li>
+                  PL/SQL tuning, caching and batch changes increased query speed by
                   <strong>about 350%</strong> and cut memory use by <strong>up to 75%</strong> on measured
-                  workloads. On critical user-facing pages, frontend and backend changes improved performance by
-                  about 250%.
+                  workloads. Frontend and backend changes improved performance on critical pages by about 250%.
                 </li>
                 <li>
-                  I moved .NET modules between Oracle schemas in dependency order without downtime or data loss.
-                  I also supported the migration of Oracle packages and procedures to Azure, used test data
-                  management tools to reproduce production issues in UAT, and managed database releases with
-                  DBmaestro.
+                  I migrated .NET modules between Oracle schemas in dependency order without downtime or data
+                  loss. I also supported the migration of Oracle packages and procedures to Azure and managed
+                  database releases with DBmaestro.
+                </li>
+              </ul>
+              <h3>Developer tools and production monitoring</h3>
+              <ul>
+                <li>
+                  I built an Oracle integration using the Model Context Protocol (MCP). I also wrote a Visual
+                  Studio Code extension that helps developers compare Oracle schemas and trace dependencies
+                  before opening a pull request.
+                </li>
+                <li>
+                  I monitor services with SolarWinds and Grafana, investigate application logs in Elasticsearch
+                  and Kibana, and use test data management tools to reproduce production issues in UAT.
+                </li>
+                <li>
+                  I maintain technical documentation for services and integrations in Confluence and SharePoint.
                 </li>
               </ul>
               <div class="tags">
                 <span>.NET 8</span><span>C#</span><span>React</span><span>Oracle</span><span>Redis</span
-                ><span>RabbitMQ</span><span>Azure</span><span>SAP</span>
+                ><span>RabbitMQ</span><span>Azure</span><span>SAP</span><span>Playwright</span><span>MCP</span>
               </div>
             </div>
           </details>
-          <details class="job" open>
+          <details class="job" id="axa" open>
             <summary>
               <span class="date">Sep 2022 – Dec 2024</span
               ><span class="role"
@@ -405,26 +470,45 @@
               ></span>
             </summary>
             <div class="job-text">
+              <p>
+                I developed and maintained software for
+                <strong>life insurance, health insurance and pensions</strong>. I worked with analysts to turn
+                changes in insurance products and business rules into new screens, service contracts and Oracle
+                database changes.
+              </p>
+              <h3>Insurance operations and integrations</h3>
               <ul>
                 <li>
-                  I built software for collections, fund trading, pensions, life and health insurance. I worked
-                  with analysts to translate requests into screens, service contracts and Oracle database
-                  changes.
+                  I extended existing applications for collections and fund trading. I integrated banking and
+                  pension services through APIs and proxies and built REST and XML services for mobile clients.
                 </li>
                 <li>
-                  I migrated legacy ASP.NET applications to .NET Core and developed REST and XML services for
-                  mobile clients. In AXATEK, I rewrote AJAX-based screens with Vue.js and TypeScript. I also
-                  simplified call center workflows in SIMPLEX.
-                </li>
-                <li>
-                  I integrated banking and pension services through APIs and proxies, contributed to the health
-                  division’s data protection work under Türkiye’s KVKK and supported data migration after the
+                  For the health insurance division, I implemented business rules and user activity logging as
+                  part of Türkiye’s KVKK data protection requirements. I also supported data migration after the
                   Groupama acquisition.
                 </li>
+              </ul>
+              <h3>Modernizing customer and internal applications</h3>
+              <ul>
                 <li>
-                  I parallelized batch processing, tuned Oracle SQL and PL/SQL packages, and delivered PDF,
-                  Excel and SSRS reports. I built Azure DevOps CI/CD pipelines and coordinated on-premises and
-                  cloud releases.
+                  I migrated legacy ASP.NET applications to .NET Core. Within a modular monolith, I worked
+                  across ASP.NET MVC screens, C# services and the Oracle data layer.
+                </li>
+                <li>
+                  In AXATEK, I rebuilt AJAX-based screens with Vue.js and TypeScript. In SIMPLEX, I simplified
+                  the steps call center staff follow to handle customer requests.
+                </li>
+              </ul>
+              <h3>Reporting, notifications and releases</h3>
+              <ul>
+                <li>
+                  I built reports in SQL Server Reporting Services (SSRS) and delivered them in PDF and Excel
+                  formats. I also helped develop and maintain SMS and email services for insurance applications.
+                </li>
+                <li>
+                  I tuned Oracle SQL queries and PL/SQL packages and parallelized batch jobs to improve
+                  throughput. I set up Azure DevOps CI/CD pipelines, coordinated on-premises and cloud releases
+                  and supported the applications in production.
                 </li>
               </ul>
               <div class="tags">
@@ -632,9 +716,10 @@
               when deciding which parts of the code an agent needs for each task.
             </p>
             <p>
-              I turn those decisions into reusable skills for implementation, testing and validation. For .NET
-              unit tests, I specify the behavior to check, provide the relevant code and review the generated
-              tests.
+              I apply those decisions in my
+              <a class="inline-link" href="#agent-skills">library of agent skills</a> for implementation,
+              testing and validation. For .NET unit tests, I specify the behavior to check, provide the relevant
+              code and review the generated tests.
             </p>
           </div>
           <div>
@@ -782,13 +867,13 @@
               <div class="overline">Engineering practice</div>
               <h3>From schema checks to automated tests</h3>
               <p>
-                I built a Visual Studio Code extension to compare Oracle schemas, trace dependencies and prepare
-                pull requests. I automated its releases with Azure DevOps YAML and wrote an Azure DevOps
-                extension that flags unsafe SQL and performance risks before a merge.
+                My Visual Studio Code extension lets developers inspect Oracle tables, see which objects a
+                schema change affects and prepare a pull request from the editor. I automated extension releases
+                with Azure DevOps YAML.
               </p>
               <p>
-                I added branch and release management for Azure DevOps, with Oracle table inspection and
-                dependency tracking in the editor. I also developed a .NET Core test generator to automate
+                I added branch and release management for Azure DevOps. My PR Validator extension flags unsafe
+                SQL and performance risks before a merge. I also built a .NET Core test generator to automate
                 repetitive unit test setup.
               </p>
               <div class="tags">
@@ -893,10 +978,7 @@
           </div>
           <div>
             <h3>Configurable business rules</h3>
-            <p>
-              I built a rule engine so teams could adjust business logic without editing application code. I
-              also developed a custom .NET object mapper to replace AutoMapper and reduce licensing costs.
-            </p>
+            <p>I built a rule engine so teams could adjust business logic without editing application code.</p>
           </div>
         </div>
       </section>
@@ -964,8 +1046,8 @@
           <div>
             <h3>AI & automation</h3>
             <p>
-              ChromaDB, n8n, RAG, LLM orchestration, vector search, prompt engineering, context engineering,
-              Codex, GitHub Copilot, Cursor, DeepSeek, Antigravity, ChatGPT, Power Automate
+              ChromaDB, n8n, MCP, RAG, LLM orchestration, vector search, prompt engineering, context
+              engineering, Codex, GitHub Copilot, Cursor, DeepSeek, Antigravity, ChatGPT, Power Automate
             </p>
           </div>
           <div>
@@ -1005,27 +1087,25 @@
           <div>
             <h3>Testing and reliability</h3>
             <p>
-              At Ford Otosan, I raised unit test coverage from zero to as high as 99% on the code I tested. I
-              also develop integration, end-to-end, regression, smoke and performance tests. I use A/B testing
-              for experiments and differential testing to compare outputs from different implementations given
-              the same input.
+              I develop integration, end-to-end, regression, smoke and performance tests. I use A/B testing for
+              experiments and differential testing to compare outputs from different implementations given the
+              same input.
             </p>
           </div>
           <div>
             <h3>Code quality and security</h3>
             <p>
-              I use Git across projects and review pull requests throughout development. At Ford Otosan we
-              reduced more than 5,000 SonarQube maintainability findings to near zero. I used SAST to analyze
-              source code and SCA to check dependencies, resolved 500 findings with penetration testers and
-              verified the fixes in Checkmarx.
+              I use Git across projects and review pull requests throughout development. I use SAST to check
+              source code for security issues and SCA to identify known vulnerabilities in third-party
+              dependencies. I rerun the relevant scans to verify fixes.
             </p>
           </div>
           <div>
             <h3>Releases and observability</h3>
             <p>
               I use Azure DevOps pipelines to promote changes through development, test, UAT, staging and
-              production. I inspect application logs in Elasticsearch and Kibana, monitor systems with
-              SolarWinds and use TOAD and DBeaver to investigate Oracle issues.
+              production. I compare errors in application logs with database activity and use TOAD and DBeaver
+              to investigate Oracle issues.
             </p>
           </div>
         </div>

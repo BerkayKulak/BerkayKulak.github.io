@@ -510,6 +510,52 @@ summary:hover .plus {
   margin: -7px 0 21px;
   padding-left: 1.15rem;
 }
+.job-text h3 {
+  margin: 26px 0 10px;
+  font-size: 1.13rem;
+  line-height: 1.4;
+  color: var(--text);
+  break-after: avoid;
+}
+.job-text h3 + ul {
+  margin-top: 0;
+}
+.skill-library {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 0 1.65rem;
+  padding: 0;
+  margin: 18px 0 0;
+  list-style: decimal-leading-zero;
+  font-size: 0.935rem;
+  line-height: 1.5;
+}
+.skill-library li {
+  margin: 0 0 0 1.5rem;
+  padding: 10px 0 10px 0.45rem;
+  border-top: 1px solid var(--line);
+  break-inside: avoid;
+}
+.skill-library li::marker {
+  content: counter(list-item, decimal-leading-zero) " ";
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 580;
+  font-variant-numeric: tabular-nums;
+}
+@media print {
+  .job-text h3 {
+    margin: 14px 0 6px;
+    font-size: 12pt;
+  }
+  .job-text li {
+    break-inside: avoid;
+  }
+  .skill-library {
+    grid-template-columns: 1fr 1fr;
+    font-size: 9.5pt;
+  }
+}
 li {
   padding-left: 0.37rem;
   text-wrap: pretty;
