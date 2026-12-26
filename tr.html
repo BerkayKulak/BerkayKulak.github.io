@@ -1,0 +1,982 @@
+<!doctype html>
+<html lang="tr" id="top">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080f19" />
+    <title>Berkay Kulak | Kıdemli .NET Geliştirici</title>
+    <meta
+      name="description"
+      content="SAP entegrasyonu, fiyatlandırma, yapay zekâ iş akışları ve bulut uygulamalarını kapsayan yazılım mühendisliği deneyimim."
+    />
+    <meta property="og:title" content="Berkay Kulak | Kıdemli .NET Geliştirici" />
+    <meta
+      property="og:description"
+      content="SAP entegrasyonu, fiyatlandırma, yapay zekâ iş akışları ve bulut uygulamalarını kapsayan yazılım mühendisliği deneyimim."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://berkaykulak.github.io/tr.html" />
+    <meta property="og:url" content="https://berkaykulak.github.io/tr.html" />
+    <meta property="og:locale" content="tr_TR" />
+    <link rel="alternate" hreflang="x-default" href="https://berkaykulak.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://berkaykulak.github.io/" />
+    <link rel="alternate" hreflang="tr" href="https://berkaykulak.github.io/tr.html" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="font" href="assets/manrope.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="font" href="assets/inter.woff2" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Berkay Kulak",
+        "jobTitle": "Kıdemli .NET Geliştirici",
+        "url": "https://berkaykulak.github.io/",
+        "sameAs": [
+          "https://www.linkedin.com/in/berkay-kulak-3442311b1/",
+          "https://github.com/BerkayKulak",
+          "https://medium.com/@BerkayKulak"
+        ],
+        "knowsAbout": [
+          "C#",
+          ".NET",
+          "Azure",
+          "AWS",
+          "System design",
+          "SAP integration",
+          "API development",
+          "React"
+        ]
+      }
+    </script>
+    <script defer src="site.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">İçeriğe geç</a>
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="icons" aria-hidden="true">
+      <defs>
+        <symbol id="i-mail" viewBox="0 0 24 24">
+          <rect x="2" y="4" width="20" height="16" rx="3" />
+          <path d="m3 6 9 7 9-7" />
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24">
+          <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z" />
+          <circle cx="12" cy="10" r="2.8" />
+        </symbol>
+        <symbol id="i-download" viewBox="0 0 24 24">
+          <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
+        </symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24">
+          <path
+            fill="currentColor"
+            stroke="none"
+            fill-rule="evenodd"
+            d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM5.2 9.4h3V19h-3zM6.7 4.8a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5Zm3.5 4.6h2.9v1.3h.05c.4-.8 1.4-1.6 2.85-1.6 3 0 3.55 1.94 3.55 4.5V19h-3v-4.8c0-1.14-.02-2.6-1.59-2.6-1.6 0-1.77 1.22-1.77 2.52V19h-3Z"
+          />
+        </symbol>
+        <symbol id="i-github" viewBox="0 0 24 24">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M12 1.3a10.9 10.9 0 0 0-3.45 21.24c.55.1.75-.23.75-.52l-.02-2.04c-3.04.66-3.69-1.29-3.69-1.29-.5-1.27-1.21-1.6-1.21-1.6-.99-.68.08-.67.08-.67 1.1.08 1.67 1.13 1.67 1.13.97 1.68 2.55 1.2 3.17.91.1-.71.38-1.2.7-1.47-2.43-.28-4.98-1.21-4.98-5.39 0-1.2.42-2.18 1.12-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3 1.12a10.5 10.5 0 0 1 5.48 0c2.09-1.42 3-1.12 3-1.12.6 1.52.22 2.64.1 2.92.71.77 1.13 1.75 1.13 2.95 0 4.19-2.56 5.1-4.99 5.38.39.34.74 1 .74 2.02l-.02 3.02c0 .29.2.63.76.52A10.9 10.9 0 0 0 12 1.3Z"
+          />
+        </symbol>
+        <symbol id="i-case" viewBox="0 0 24 24">
+          <rect x="2" y="6" width="20" height="15" rx="2.5" />
+          <path d="M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2m-9 0v15M17 6v15" />
+        </symbol>
+        <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24">
+          <path d="M5 12h14" />
+          <path d="M12 5v14" />
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" /></symbol>
+        <symbol id="i-x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" /></symbol>
+        <symbol id="i-layers" viewBox="0 0 24 24">
+          <path d="m12 2 10 5-10 5L2 7zm-10 10 10 5 10-5M2 17l10 5 10-5" />
+        </symbol>
+        <symbol id="i-terminal" viewBox="0 0 24 24">
+          <rect x="2" y="4" width="20" height="16" rx="2" />
+          <path d="m6 9 3 3-3 3m6 0h5" />
+        </symbol>
+        <symbol id="i-box" viewBox="0 0 24 24">
+          <path d="M12 2 2 7v10l10 5 10-5V7L12 2zM2 7l10 5 10-5M12 12v10M7 4.5l10 5" />
+        </symbol>
+        <symbol id="i-flow" viewBox="0 0 24 24">
+          <circle cx="5" cy="6" r="3" />
+          <circle cx="19" cy="6" r="3" />
+          <circle cx="12" cy="18" r="3" />
+          <path d="M5 9v1q0 2 2 2h10q2 0 2-2V9m-7 3v3" />
+        </symbol>
+        <symbol id="i-book" viewBox="0 0 24 24">
+          <path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15" />
+        </symbol>
+        <symbol id="i-award" viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="6" />
+          <path d="m8 13-2 9 6-3 6 3-2-9" />
+        </symbol>
+      </defs>
+    </svg>
+    <header>
+      <div class="wrap topbar">
+        <a class="brand" href="#top" aria-label="Berkay Kulak"><span>&lt;</span>BK<span>/&gt;</span></a>
+        <nav aria-label="Ana menü" id="primary">
+          <a href="#experience" class="">Deneyim</a><a href="#projects" class="">Projeler</a
+          ><a href="#skills" class="">Yetkinlikler</a><a href="#writing" class="">Yazılar</a>
+        </nav>
+        <div class="actions">
+          <div class="lang" aria-label="Dil">
+            <a lang="en" hreflang="en" href="./index.html">EN</a><span>/</span
+            ><a lang="tr" hreflang="tr" href="./tr.html" aria-current="page">TR</a>
+          </div>
+          <a href="#contact" class="mail"
+            ><svg
+              height="21"
+              width="21"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <use href="#i-mail" /></svg
+            >İletişim</a
+          >
+          <button type="button" id="toggle" aria-expanded="false" aria-controls="primary" aria-label="Menü">
+            <svg
+              height="21"
+              width="21"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <use href="#i-menu" /></svg
+            ><svg
+              height="21"
+              width="21"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <use href="#i-x" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero" aria-label="Berkay Kulak">
+        <div class="wrap hero-wrap">
+          <div class="intro">
+            <div class="location">
+              <svg
+                height="21"
+                width="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <use href="#i-pin" /></svg
+              >İstanbul, Türkiye<span></span>Yurt dışına taşınmaya açığım
+            </div>
+            <h1>Berkay Kulak<span>.</span></h1>
+            <p class="role-title">Kıdemli .NET Geliştirici</p>
+            <p class="about">
+              Dört yılı aşkın süredir otomotiv, sigorta ve e-ticaret sektörlerinde .NET uygulamaları
+              geliştiriyorum. Ford Otosan’da SAP entegrasyonuna liderlik ediyor, fiyat farklarını incelemek için
+              yapay zekâ iş akışları tasarlıyorum.
+            </p>
+            <div class="cta">
+              <a class="button" href="Berkay-Kulak-Resume.pdf" download="Berkay-Kulak-Resume.pdf"
+                ><svg
+                  height="21"
+                  width="21"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <use href="#i-download" /></svg
+                >CV indir (EN)</a
+              >
+              <div class="social">
+                <a
+                  aria-label="GitHub"
+                  title="GitHub"
+                  href="https://github.com/BerkayKulak"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg
+                    height="21"
+                    width="21"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <use href="#i-github" /></svg></a
+                ><a
+                  aria-label="LinkedIn"
+                  title="LinkedIn"
+                  href="https://www.linkedin.com/in/berkay-kulak-3442311b1/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg
+                    height="21"
+                    width="21"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <use href="#i-linkedin" /></svg></a
+                ><a aria-label="E-posta" title="E-posta" href="mailto:kulakberkay15@gmail.com"
+                  ><svg
+                    height="21"
+                    width="21"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <use href="#i-mail" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="art" aria-hidden="true">
+            <img src="assets/stack.svg" width="640" height="536" alt="" fetchpriority="high" />
+          </div>
+        </div>
+      </section>
+      <section id="experience" class="wrap part">
+        <div class="section-head">
+          <h2>
+            <svg
+              height="21"
+              width="21"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <use href="#i-case" /></svg
+            >İş deneyimi
+          </h2>
+          <button type="button" class="all" id="expand" data-more="Tümünü aç" data-less="Tümünü kapat">
+            <span>Tümünü aç</span
+            ><svg
+              height="21"
+              width="21"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <use href="#i-down" />
+            </svg>
+          </button>
+        </div>
+        <div class="timeline">
+          <details class="job" open>
+            <summary>
+              <span class="date">Ara 2024 – Günümüz</span
+              ><span class="role"
+                ><span class="firm">Ford Otosan</span><span>Yazılım Mühendisi · .NET / Full-Stack</span
+                ><small>BilgeAdam Technology aracılığıyla</small></span
+              ><span class="plus"
+                ><svg
+                  height="21"
+                  width="21"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <use href="#i-plus" /></svg
+              ></span>
+            </summary>
+            <div class="job-text">
+              <ul>
+                <li>
+                  <strong>SAP-FO Türkiye</strong> projesinin yazılım ekibine liderlik ediyorum. Muhasebe ve
+                  faturalama gereksinimlerini iş birimleri ve analistlerle belirliyorum. .NET entegrasyonunu
+                  tasarlıyor, hangi finansal güncellemelerin tek işlemde tamamlanması gerektiğini tanımlıyor ve
+                  geliştirme sürecinde ekibe rehberlik ediyorum.
+                </li>
+                <li>
+                  Uçtan uca entegrasyon testlerinin süresini <strong>yaklaşık %85</strong> azalttık. Test
+                  kapsamını ölçmek ve ekibin doğrulayabileceği sonuçlar üretmek için ajan becerilerini manuel
+                  olarak çalıştırdım.
+                </li>
+                <li>
+                  React arayüzleri ve RAM iş ortakları için ASP.NET MVC API’leri geliştiriyorum. Agile/Scrum
+                  ekibimizde geliştirme boyunca kod incelemeleri yapıyor ve yazılım mühendislerine mentorluk
+                  veriyorum.
+                </li>
+                <li>
+                  C# ile geliştirdiğim bir mediator üzerinden CQRS uyguladım. Sık yapılan sorgular için Redis
+                  önbellekleme stratejileri tasarladım ve arka plan servislerini iyileştirdim. PL/SQL,
+                  önbellekleme ve toplu işlem optimizasyonları sayesinde ölçtüğümüz iş yüklerinde sorgu hızı
+                  <strong>yaklaşık %350</strong> arttı, bellek kullanımı <strong>%75’e kadar</strong> azaldı.
+                </li>
+                <li>
+                  Monolitik yapıdan mikroservislere geçişte .NET modüllerini bağımlılık sırasına göre Oracle
+                  şemaları arasında taşıdım. Geçişi kesinti ve veri kaybı olmadan tamamladım.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>C#</span><span>.NET</span><span>React</span><span>Oracle</span><span>Redis</span
+                ><span>Azure</span><span>SAP</span>
+              </div>
+            </div>
+          </details>
+          <details class="job" open>
+            <summary>
+              <span class="date">Eyl 2022 – Ara 2024</span
+              ><span class="role"
+                ><span class="firm">AXA Insurance</span><span>Yazılım Mühendisi · .NET / Full-Stack</span></span
+              ><span class="plus"
+                ><svg
+                  height="21"
+                  width="21"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <use href="#i-plus" /></svg
+              ></span>
+            </summary>
+            <div class="job-text">
+              <ul>
+                <li>
+                  Eski sigortacılık uygulamalarını .NET Core’a taşıdım, çalışanlara ve müşterilere yönelik C#
+                  servisleri geliştirdim. Modüler monolit mimarisinde ASP.NET MVC ve Oracle üzerinde çalışan
+                  Vue.js ve TypeScript arayüzleri hazırladım.
+                </li>
+                <li>
+                  SQL ve PL/SQL sorgularını iyileştirip toplu işleri paralel çalışacak şekilde düzenledim. Azure
+                  DevOps CI/CD süreçlerini kurdum ve canlıya geçişleri ekiple koordine ettim.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>.NET Core</span><span>Vue.js</span><span>TypeScript</span><span>Oracle</span
+                ><span>Azure DevOps</span>
+              </div>
+            </div>
+          </details>
+          <details class="job">
+            <summary>
+              <span class="date">Ağu – Eyl 2022</span
+              ><span class="role"
+                ><span class="firm">Jotform</span><span>DevOps Mühendisliği Stajyeri</span></span
+              ><span class="plus"
+                ><svg
+                  height="21"
+                  width="21"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <use href="#i-plus" /></svg
+              ></span>
+            </summary>
+            <div class="job-text">
+              <ul>
+                <li>
+                  Çok iş parçacıklı süreçleri profilleyerek bir test iş yükünde bellek kullanımını %80–90
+                  azalttım. Node.js servisleri geliştirdim, RabbitMQ kuyruklarını bağladım ve Bash ile görevleri
+                  otomatikleştirdim.
+                </li>
+                <li>İşlem, depolama, mesajlaşma ve izleme için Amazon EC2, S3, SQS ve CloudWatch kullandım.</li>
+              </ul>
+              <div class="tags"><span>Node.js</span><span>RabbitMQ</span><span>Bash</span><span>AWS</span></div>
+            </div>
+          </details>
+          <details class="job">
+            <summary>
+              <span class="date">Haz – Ağu 2022</span
+              ><span class="role"
+                ><span class="firm">Kariyer.net</span><span>Yazılım Mühendisliği Stajyeri</span></span
+              ><span class="plus"
+                ><svg
+                  height="21"
+                  width="21"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <use href="#i-plus" /></svg
+              ></span>
+            </summary>
+            <div class="job-text">
+              <ul>
+                <li>
+                  ASP.NET Core’da JWT, oturum ve çerez ile kimlik doğrulama geliştirdim. EF Core ile Repository
+                  ve Unit of Work kalıplarını uyguladım. Birim ve entegrasyon testleri yazdım, servisleri Docker
+                  ile paketledim ve CI/CD süreçlerini destekledim.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>ASP.NET Core</span><span>EF Core</span><span>JWT</span><span>Docker</span>
+              </div>
+            </div>
+          </details>
+          <details class="job">
+            <summary>
+              <span class="date">Haz 2021 – Oca 2022</span
+              ><span class="role"
+                ><span class="firm">Web Services Pros</span><span>Yazılım Mühendisi</span></span
+              ><span class="plus"
+                ><svg
+                  height="21"
+                  width="21"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <use href="#i-plus" /></svg
+              ></span>
+            </summary>
+            <div class="job-text">
+              <ul>
+                <li>
+                  E-ticaret servislerini SAP, Sage ve QuickBooks ile entegre edip dağıtık web servislerindeki
+                  hataları giderdim. SQL Server ve MongoDB kullanan C# ve Node.js servisleri geliştirdim ve AWS
+                  için Docker ile paketledim.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>C#</span><span>Node.js</span><span>SQL Server</span><span>MongoDB</span><span>AWS</span>
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+      <section class="wrap part" id="projects">
+        <div class="section-head">
+          <h2>
+            <svg
+              height="21"
+              width="21"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <use href="#i-box" /></svg
+            >Seçili projeler
+          </h2>
+        </div>
+        <div class="showcase">
+          <div class="tabs" aria-label="Proje seç">
+            <a class="project-tab" href="#project-0" id="link-0"
+              ><svg
+                height="21"
+                width="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <use href="#i-box" /></svg
+              >CRM ve depo yönetimi</a
+            ><a class="project-tab" href="#project-1" id="link-1"
+              ><svg
+                height="21"
+                width="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <use href="#i-layers" /></svg
+              >Fiyatlandırma</a
+            ><a class="project-tab" href="#project-2" id="link-2"
+              ><svg
+                height="21"
+                width="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <use href="#i-flow" /></svg
+              >Yapay zekâ iş akışları</a
+            ><a class="project-tab" href="#project-3" id="link-3"
+              ><svg
+                height="21"
+                width="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <use href="#i-terminal" /></svg
+              >Geliştirici araçları</a
+            >
+          </div>
+          <div class="project-detail">
+            <article class="project" id="project-0" aria-labelledby="link-0">
+              <div class="overline">Serbest proje · AWS</div>
+              <h3>Üç satış kanalı için tek CRM</h3>
+              <p>
+                Freelance ekibimizle web ve mobil cihazlarda çalışan bir CRM ve depo yönetim uygulaması
+                geliştirdik. Her iki istemcinin kullandığı backend API’lerini geliştirdim ve arayüzlerinde görev
+                aldım. Node.js ile Shopify, DOTmed ve BiMedis’i CRM’e bağladım.
+              </p>
+              <p>
+                Uygulamayı Amazon EC2 üzerinde barındırdık. Gelen trafiği Elastic Load Balancing ile dağıttık.
+                Nesne depolama için Amazon S3, içerikleri istemcilere ulaştırmak için CDN kullandık. Alan
+                adlarını, TLS sertifikalarını ve sunuculara SSH erişimini yönettim.
+              </p>
+              <div class="tags">
+                <span>Node.js</span><span>EC2</span><span>S3</span><span>ELB</span><span>CDN</span
+                ><span>TLS</span><span>SSH</span>
+              </div>
+            </article>
+            <article class="project" id="project-1" aria-labelledby="link-1">
+              <div class="overline">Ford Otosan · Satın alma</div>
+              <h3>Malzeme fiyatlarının izlenebilirliği</h3>
+              <p>
+                Satın alma ekiplerinin parça ve malzeme fiyatlarının nasıl hesaplandığını görmesi gerekiyordu.
+                Hesapları denetleyip maliyet avantajlarını belirleyebilecekleri sistemin tasarımına liderlik
+                ettim.
+              </p>
+              <p>
+                Mühendisler ve ürün sahipleriyle bağımlılıkları çıkardık. Böylece 15 DevExpress maliyet analizi
+                ekranının geliştirme süresi altı aydan dört haftaya indi. MetaSource ekibiyle 1.000’den fazla
+                sac malzemenin fiyatlandırmasını otomatikleştirdik. Ekibimiz 2025’te Ford Otosan’ın maliyet
+                kategorisindeki çalışan ödülünü kazandı.
+              </p>
+              <div class="tags"><span>C#</span><span>DevExpress</span><span>SQL</span><span>Oracle</span></div>
+            </article>
+            <article class="project" id="project-2" aria-labelledby="link-2">
+              <div class="overline">Ford Otosan · MEGA AI</div>
+              <h3>Fiyat farklarının incelenmesi</h3>
+              <p>
+                MEGA AI kapsamındaki CORTEX için toplu işleri, n8n akışlarını ve Azure AI Foundry model
+                çağrılarını koordine eden .NET altyapısını tasarladım. İş birimleri fiyat farklarını
+                doğrulayabiliyor, yapay zekâ ile yorumlayabiliyor ve kaynak verileri standartlaştırabiliyor.
+              </p>
+              <p>
+                İlgili bağlamı vektör aramasıyla getiren RAG akışları geliştirdim. Ekibin model yanıtlarını
+                inceleyebilmesi için çıktı doğrulama ve denetim adımları ekledim. Bu iş akışlarında geliştirme
+                verimliliğinin yaklaşık %40 arttığını tahmin ettik.
+              </p>
+              <div class="tags">
+                <span>.NET</span><span>n8n</span><span>Azure AI Foundry</span><span>RAG</span>
+              </div>
+            </article>
+            <article class="project" id="project-3" aria-labelledby="link-3">
+              <div class="overline">Yazılım geliştirme</div>
+              <h3>Şema kontrollerinden otomatik testlere</h3>
+              <p>
+                Oracle şemalarını karşılaştırmak, bağımlılıkları izlemek ve pull request hazırlamak için bir
+                Visual Studio Code eklentisi geliştirdim. Sürüm yayınlarını Azure DevOps YAML ile
+                otomatikleştirdim. Bir Azure DevOps eklentisiyle kod birleşmeden önce riskli SQL ifadelerini ve
+                performans sorunlarını işaretledim.
+              </p>
+              <p>
+                Kodlama, test ve doğrulama için tekrar kullanılabilen ajan becerileri tasarladım ve
+                iyileştirdim. Kodlama ajanlarını paralel çalıştırdım. Codex ve GitHub Copilot ile .NET testleri
+                oluşturup SonarQube ve Checkmarx bulgularını giderdim. Bu süreçlerde Cursor ve DeepSeek’i de
+                değerlendirdim.
+              </p>
+              <div class="tags">
+                <span>VS Code</span><span>Git</span><span>Azure DevOps</span><span>YAML</span><span>Codex</span>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="extra">
+          <div>
+            <h3>TravelIt</h3>
+            <p>
+              TEKNOFEST 2022 Turizm Teknolojileri kategorisinde Türkiye üçüncüsü olan seyahat platformunun
+              backend uygulamasını geliştirdim.
+            </p>
+            <a
+              href="https://international.gidatarim.edu.tr/haber/our-goksutech-team-which-came-third-in-turkey-in-the-teknofest-2022-tourism-technologies-category-received-its-award-from-the-chairman-of-the-board-of-teknofest-mr-selcuk-bayraktar"
+              class="text-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><svg
+                height="21"
+                width="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <use href="#i-award" /></svg
+              >Üniversite duyurusu</a
+            >
+          </div>
+          <div>
+            <h3>Eğitim pazaryeri</h3>
+            <p>
+              Ocelot API ağ geçidi, MassTransit üzerinden RabbitMQ mesajlaşması ve Docker Compose ortamı içeren
+              bir .NET mikroservis projesi geliştirdim.
+            </p>
+            <a
+              href="https://github.com/BerkayKulak/Microservice-Architecture-PlatformApp"
+              class="text-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><svg
+                height="21"
+                width="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <use href="#i-github" /></svg
+              >GitHub kaynak kodu</a
+            >
+          </div>
+          <div>
+            <h3>Commerce-Coop</h3>
+            <p>
+              Angular ile geliştirdiğim mağaza arayüzünü .NET Core servislerine bağladım. Müşteriler ürünleri
+              arayabiliyor, sıralayabiliyor, filtreleyebiliyor ve Stripe üzerinden ödeme yapabiliyor.
+            </p>
+            <a
+              href="https://github.com/BerkayKulak/Commerce-Coop"
+              class="text-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><svg
+                height="21"
+                width="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <use href="#i-github" /></svg
+              >GitHub kaynak kodu</a
+            >
+          </div>
+          <div>
+            <h3>Araç kiralama uygulaması</h3>
+            <p>
+              Araç kiralama uygulamasının rezervasyon, fiyatlandırma ve yönetim özelliklerini hem arayüz hem de
+              backend tarafında geliştirdim.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap part" id="skills">
+        <div class="section-head">
+          <h2>
+            <svg
+              height="21"
+              width="21"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <use href="#i-layers" /></svg
+            >Teknik yetkinlikler
+          </h2>
+        </div>
+        <div class="groups">
+          <div>
+            <h3>Backend ve API</h3>
+            <p>C#, .NET Core, ASP.NET Core, ASP.NET MVC, Entity Framework Core, Node.js, Python, JWT</p>
+          </div>
+          <div>
+            <h3>Arayüz</h3>
+            <p>React, Vue.js, TypeScript, JavaScript, DevExpress</p>
+          </div>
+          <div>
+            <h3>Sistem tasarımı</h3>
+            <p>Mikroservisler, modüler monolitler, CQRS, dağıtık sistemler, arka plan servisleri, SOLID</p>
+          </div>
+          <div>
+            <h3>Veri ve mesajlaşma</h3>
+            <p>
+              SQL Server, Oracle, PL/SQL, PostgreSQL, MongoDB, MySQL, Redis, RabbitMQ, MassTransit, Hangfire,
+              Control-M
+            </p>
+          </div>
+          <div>
+            <h3>Bulut ve dağıtım</h3>
+            <p>
+              AWS (EC2, S3, SQS, ELB, CloudWatch), Azure, Azure DevOps, Docker, Git, CI/CD, YAML, Bash, ELK
+              Stack, Grafana
+            </p>
+          </div>
+          <div>
+            <h3>Test ve güvenlik</h3>
+            <p>xUnit, NUnit, Moq, Playwright, SonarQube, Checkmarx, SAST, SCA</p>
+          </div>
+          <div>
+            <h3>Yapay zekâ ve otomasyon</h3>
+            <p>
+              Azure AI Foundry, n8n, RAG, GitHub Copilot, Codex, Cursor, DeepSeek, Antigravity, Power Automate
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap part">
+        <div class="section-head">
+          <h2>
+            <svg
+              height="21"
+              width="21"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <use href="#i-terminal" /></svg
+            >Yazılım geliştirme süreçlerim
+          </h2>
+        </div>
+        <div class="extra practices">
+          <div>
+            <h3>Tasarım incelemeleri</h3>
+            <p>
+              Analistler ve ürün sahipleriyle HOPEX diyagramlarını inceliyor, Figma tasarımlarını
+              değerlendiriyor ve gereksinimleri geliştirme ve test planlarına dönüştürüyorum. Dört veritabanı
+              motorunun OLTP ve OLAP iş yüklerinde bellek kullanımını karşılaştırdım. Mimari incelemelerde bu
+              sonuçların ölçeklenebilirlik açısından ne ifade ettiğini anlattım.
+            </p>
+          </div>
+          <div>
+            <h3>Test ve güvenilirlik</h3>
+            <p>
+              Ford Otosan’da test ettiğim kodlarda birim testi kapsamını sıfırdan %99’a kadar çıkardım.
+              Entegrasyon, uçtan uca, regresyon, smoke ve performans testleri geliştiriyorum. Deneylerde A/B
+              testlerinden yararlanıyorum. Diferansiyel testlerde aynı girdiyi farklı uygulamalara verip
+              çıktıları karşılaştırıyorum.
+            </p>
+          </div>
+          <div>
+            <h3>Kod kalitesi ve güvenlik</h3>
+            <p>
+              Tüm projelerimde Git kullanıyor ve geliştirme boyunca kod değişikliklerini inceliyorum. Ford
+              Otosan’da ekibimiz 5.000’den fazla SonarQube bakım bulgusunu sıfıra yaklaştırdı. Kaynak kodu SAST
+              ile, bağımlılıkları SCA ile analiz ettim. Sızma testi ekibiyle 500 güvenlik bulgusunu giderip
+              düzeltmeleri Checkmarx ile doğruladım.
+            </p>
+          </div>
+          <div>
+            <h3>Ekip içi geliştirme araçları</h3>
+            <p>
+              Ekiplerin kodu değiştirmeden iş kurallarını güncelleyebilmesi için bir kural motoru geliştirdim.
+              Lisans maliyetini azaltmak amacıyla AutoMapper yerine kendi .NET nesne eşleme aracımı yazdım.
+              Playwright ve GitHub Copilot SDK ile iş analizi toplantılarının notlarını Confluence belgelerine
+              dönüştürdüm. Canlı ortam sorunlarının takibini Power Automate ile otomatikleştirdim.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap part" id="writing">
+        <div class="section-head">
+          <h2>
+            <svg
+              height="21"
+              width="21"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <use href="#i-book" /></svg
+            >Teknik yazılar
+          </h2>
+          <a href="https://medium.com/@BerkayKulak" class="text-link" target="_blank" rel="noopener noreferrer"
+            >Medium profili</a
+          >
+        </div>
+        <p>.NET, dağıtık sistemler, bulut altyapısı ve veri işleme üzerine 100’den fazla yazı yayımladım.</p>
+        <a
+          href="https://medium.com/@BerkayKulak/local-cqrs-mediator-with-pipeline-behaviors-bc3eb9db543e"
+          class="article"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><strong>Local CQRS/Mediator with pipeline behaviors</strong><span>İngilizce</span></a
+        ><a
+          href="https://medium.com/@BerkayKulak/b%C3%BCy%C3%BCk-%C3%B6l%C3%A7ekli-sistemlerin-yaz%C4%B1l%C4%B1m-mimarisi-ve-teknolojisi-2-%C3%B6l%C3%A7eklenebilirlik-ae923524aaa4"
+          class="article"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><strong>Büyük Ölçekli Sistemlerin Yazılım Mimarisi ve Teknolojisi 2 — Ölçeklenebilirlik</strong
+          ><span>Türkçe</span></a
+        ><a
+          href="https://medium.com/@BerkayKulak/elasticsearch-veri-arama-4-c84eb23318db"
+          class="article"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><strong>Elasticsearch Veri Arama 4</strong><span>Türkçe</span></a
+        >
+      </section>
+      <section class="wrap part education">
+        <div>
+          <h2>Eğitim</h2>
+          <h3>Bilgisayar Mühendisliği Lisans Programı</h3>
+          <p>Konya Gıda ve Tarım Üniversitesi</p>
+          <small>2018 – 2023 &nbsp;·&nbsp; GNO 3,30</small>
+        </div>
+        <div>
+          <h2>Yabancı dil</h2>
+          <h3>İngilizce</h3>
+          <p>B2 · Orta üstü</p>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="footrow">
+          <div>
+            <h2>İletişim<span>.</span></h2>
+            <p>İstanbul’da yaşıyorum. Backend ve full-stack pozisyonları için yurt dışına taşınmaya açığım.</p>
+            <a href="mailto:kulakberkay15@gmail.com" class="email">kulakberkay15@gmail.com</a>
+          </div>
+          <div class="social">
+            <a
+              aria-label="GitHub"
+              title="GitHub"
+              href="https://github.com/BerkayKulak"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><svg
+                height="21"
+                width="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <use href="#i-github" /></svg></a
+            ><a
+              aria-label="LinkedIn"
+              title="LinkedIn"
+              href="https://www.linkedin.com/in/berkay-kulak-3442311b1/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><svg
+                height="21"
+                width="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <use href="#i-linkedin" /></svg></a
+            ><a aria-label="E-posta" title="E-posta" href="mailto:kulakberkay15@gmail.com"
+              ><svg
+                height="21"
+                width="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <use href="#i-mail" /></svg
+            ></a>
+          </div>
+        </div>
+        <div class="last"><span>© Berkay Kulak</span><a href="#top" class="">Başa dön</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
