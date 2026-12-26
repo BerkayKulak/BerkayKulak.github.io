@@ -4,12 +4,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#080f19" />
-    <title>Berkay Kulak | Senior .NET Developer</title>
+    <title>Berkay Kulak | Senior Software Engineer</title>
     <meta
       name="description"
       content="Backend and full-stack engineering portfolio. Explore my work on SAP integration, pricing, AI orchestration and cloud applications at Ford Otosan and beyond."
     />
-    <meta property="og:title" content="Berkay Kulak | Senior .NET Developer" />
+    <meta property="og:title" content="Berkay Kulak | Senior Software Engineer" />
     <meta
       property="og:description"
       content="Backend and full-stack engineering portfolio. Explore my work on SAP integration, pricing, AI orchestration and cloud applications at Ford Otosan and beyond."
@@ -30,7 +30,7 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Berkay Kulak",
-        "jobTitle": "Senior .NET Developer",
+        "jobTitle": "Senior Software Engineer",
         "url": "https://berkaykulak.github.io/",
         "sameAs": [
           "https://www.linkedin.com/in/berkay-kulak-3442311b1/",
@@ -44,8 +44,11 @@
           "AWS",
           "System design",
           "SAP integration",
-          "API development",
-          "React"
+          "REST APIs",
+          "React",
+          "Retrieval-augmented generation",
+          "Context engineering",
+          "Prompt engineering"
         ]
       }
     </script>
@@ -121,8 +124,9 @@
       <div class="wrap topbar">
         <a class="brand" href="#top" aria-label="Berkay Kulak"><span>&lt;</span>BK<span>/&gt;</span></a>
         <nav aria-label="Main" id="primary">
-          <a href="#experience" class="">Experience</a><a href="#projects" class="">Projects</a
-          ><a href="#skills" class="">Skills</a><a href="#writing" class="">Writing</a>
+          <a href="#experience" class="">Experience</a><a href="#ai" class="">AI</a
+          ><a href="#projects" class="">Projects</a><a href="#skills" class="">Skills</a
+          ><a href="#writing" class="">Writing</a><a href="#certifications" class="">Certificates</a>
         </nav>
         <div class="actions">
           <div class="lang" aria-label="Language">
@@ -194,10 +198,10 @@
               >Istanbul, Türkiye<span></span>Open to relocation
             </div>
             <h1>Berkay Kulak<span>.</span></h1>
-            <p class="role-title">Senior .NET Developer</p>
+            <p class="role-title">Senior Software Engineer</p>
             <p class="about">
-              I’ve spent 4+ years building .NET applications for automotive, insurance and e-commerce teams. At
-              Ford Otosan, I lead SAP integration and design AI workflows to investigate pricing discrepancies.
+              I build .NET services for procurement and manufacturing at Ford Otosan. I lead SAP integration and
+              design AI workflows that let teams trace pricing discrepancies back to source records.
             </p>
             <div class="cta">
               <a class="button" href="Berkay-Kulak-Resume.pdf" download="Berkay-Kulak-Resume.pdf"
@@ -313,8 +317,8 @@
             <summary>
               <span class="date">Dec 2024 – Present</span
               ><span class="role"
-                ><span class="firm">Ford Otosan</span><span>Software Engineer · .NET / Full-Stack</span
-                ><small>via BilgeAdam Technology</small></span
+                ><span class="firm">Ford Otosan</span><span>Senior Software Developer · .NET / Full-Stack</span
+                ><small>via BilgeAdam Technology · Promoted from mid-level to senior in March 2026</small></span
               ><span class="plus"
                 ><svg
                   height="21"
@@ -334,32 +338,43 @@
               <ul>
                 <li>
                   I lead engineering for <strong>SAP-FO Türkiye</strong>. I work with business teams and
-                  analysts to define accounting and invoicing requirements. I then design the .NET integration,
-                  define which financial updates must succeed together and guide the team through
-                  implementation.
+                  analysts to define accounting and invoicing requirements, decide which financial updates must
+                  succeed together and guide the team through the .NET integration.
                 </li>
                 <li>
-                  We cut end-to-end integration testing time by <strong>about 85%</strong>. I manually ran agent
-                  skills to measure test coverage and produce results that engineers could verify.
+                  We cut end-to-end integration testing time by <strong>about 85%</strong>. I ran agent skills
+                  manually to measure coverage and turn test runs into results the team could verify.
                 </li>
                 <li>
-                  I develop React interfaces and build ASP.NET MVC APIs for RAM partners. On our Agile/Scrum
-                  team, I review code throughout development and mentor engineers.
+                  For MEGA AI, I led the design of <a class="inline-link" href="#ai">CORTEX</a>, a system that
+                  helps business teams check pricing discrepancies against source records.
                 </li>
                 <li>
-                  I implemented CQRS with a custom C# mediator, designed Redis caching for frequent lookups and
-                  optimized background workers. Together, PL/SQL tuning, caching and batch processing
-                  improvements increased query speed by <strong>about 350%</strong> and cut memory use by
-                  <strong>up to 75%</strong> on the workloads we measured.
+                  I modernize procurement and raw material applications built on .NET Framework 4.8 and PL/SQL.
+                  I build REST APIs, including ASP.NET MVC endpoints for RAM partners, and develop React
+                  interfaces. I mentor engineers and review pull requests on our Agile/Scrum team.
                 </li>
                 <li>
-                  I migrated .NET modules across Oracle schemas in dependency order as the monolith evolved
-                  toward microservices. The migration finished without downtime or data loss.
+                  I split reads and writes with CQRS and a custom C# mediator. I used Redis for frequent Oracle
+                  lookups and RabbitMQ with MassTransit for event-driven messaging. I manage long-running work
+                  with Hangfire and schedule batch jobs with Control-M.
+                </li>
+                <li>
+                  PL/SQL tuning, caching and batch processing changes increased query speed by
+                  <strong>about 350%</strong> and cut memory use by <strong>up to 75%</strong> on measured
+                  workloads. On critical user-facing pages, frontend and backend changes improved performance by
+                  about 250%.
+                </li>
+                <li>
+                  I moved .NET modules between Oracle schemas in dependency order without downtime or data loss.
+                  I also supported the migration of Oracle packages and procedures to Azure, used test data
+                  management tools to reproduce production issues in UAT, and managed database releases with
+                  DBmaestro.
                 </li>
               </ul>
               <div class="tags">
-                <span>C#</span><span>.NET</span><span>React</span><span>Oracle</span><span>Redis</span
-                ><span>Azure</span><span>SAP</span>
+                <span>.NET 8</span><span>C#</span><span>React</span><span>Oracle</span><span>Redis</span
+                ><span>RabbitMQ</span><span>Azure</span><span>SAP</span>
               </div>
             </div>
           </details>
@@ -367,7 +382,11 @@
             <summary>
               <span class="date">Sep 2022 – Dec 2024</span
               ><span class="role"
-                ><span class="firm">AXA Insurance</span><span>Software Engineer · .NET / Full-Stack</span></span
+                ><span class="firm">AXA Insurance</span><span>Software Developer · .NET / Full-Stack</span
+                ><small
+                  >Joined part-time as a junior developer · Moved to a full-time mid-level role in August
+                  2023</small
+                ></span
               ><span class="plus"
                 ><svg
                   height="21"
@@ -386,25 +405,38 @@
             <div class="job-text">
               <ul>
                 <li>
-                  I migrated legacy insurance applications to .NET Core and developed C# services for employees
-                  and customers. I built Vue.js and TypeScript interfaces on top of ASP.NET MVC and Oracle in a
-                  modular monolith.
+                  I built software for collections, fund trading, pensions, life and health insurance. I worked
+                  with analysts to translate requests into screens, service contracts and Oracle database
+                  changes.
                 </li>
                 <li>
-                  I tuned SQL and PL/SQL, parallelized batch jobs and established Azure DevOps CI/CD pipelines.
-                  I also coordinated production releases with the team.
+                  I migrated legacy ASP.NET applications to .NET Core and developed REST and XML services for
+                  mobile clients. In AXATEK, I rewrote AJAX-based screens with Vue.js and TypeScript. I also
+                  simplified call center workflows in SIMPLEX.
+                </li>
+                <li>
+                  I integrated banking and pension services through APIs and proxies, contributed to the health
+                  division’s data protection work under Türkiye’s KVKK and supported data migration after the
+                  Groupama acquisition.
+                </li>
+                <li>
+                  I parallelized batch processing, tuned Oracle SQL and PL/SQL packages, and delivered PDF,
+                  Excel and SSRS reports. I built Azure DevOps CI/CD pipelines and coordinated on-premises and
+                  cloud releases.
                 </li>
               </ul>
               <div class="tags">
-                <span>.NET Core</span><span>Vue.js</span><span>TypeScript</span><span>Oracle</span
-                ><span>Azure DevOps</span>
+                <span>.NET Core</span><span>ASP.NET MVC</span><span>Vue.js</span><span>TypeScript</span
+                ><span>Oracle</span><span>SSRS</span><span>Azure DevOps</span>
               </div>
             </div>
           </details>
           <details class="job">
             <summary>
               <span class="date">Aug – Sep 2022</span
-              ><span class="role"><span class="firm">Jotform</span><span>DevOps Engineer Intern</span></span
+              ><span class="role"
+                ><span class="firm">Jotform</span><span>DevOps Engineer Intern</span
+                ><small>Ankara · Best Enterprise Infrastructure Project award</small></span
               ><span class="plus"
                 ><svg
                   height="21"
@@ -423,22 +455,31 @@
             <div class="job-text">
               <ul>
                 <li>
-                  I profiled multithreaded processes and reduced memory use by 80–90% in a test workload. I also
-                  developed Node.js services, connected RabbitMQ queues and automated tasks with Bash.
+                  I separated PDF processing and machine learning tasks into parallel threads. In the test
+                  workload, memory use fell by <strong>80–90%</strong> and CPU efficiency improved by 250%.
                 </li>
                 <li>
-                  I worked with Amazon EC2, S3, SQS and CloudWatch for compute, storage, messaging and
-                  monitoring.
+                  I used Python, NumPy and scikit-learn to analyze CSV data and update models. I visualized
+                  results with Matplotlib and Seaborn and sent model outputs to Node.js services through
+                  RabbitMQ.
+                </li>
+                <li>
+                  I added role-based authorization, Winston logs and Slack and Discord notifications. I worked
+                  with EC2, S3, SQS and CloudWatch, automated tasks with Bash and PowerShell, and set builds to
+                  fail when tests failed.
                 </li>
               </ul>
-              <div class="tags"><span>Node.js</span><span>RabbitMQ</span><span>Bash</span><span>AWS</span></div>
+              <div class="tags">
+                <span>Python</span><span>scikit-learn</span><span>Node.js</span><span>RabbitMQ</span
+                ><span>MySQL</span><span>MongoDB</span><span>Docker</span><span>AWS</span>
+              </div>
             </div>
           </details>
           <details class="job">
             <summary>
               <span class="date">Jun – Aug 2022</span
               ><span class="role"
-                ><span class="firm">Kariyer.net</span><span>Software Engineer Intern</span></span
+                ><span class="firm">Kariyer.net</span><span>Software Developer Intern</span></span
               ><span class="plus"
                 ><svg
                   height="21"
@@ -457,21 +498,28 @@
             <div class="job-text">
               <ul>
                 <li>
-                  I implemented JWT, session and cookie authentication in ASP.NET Core, used Repository and Unit
-                  of Work patterns with EF Core, and wrote unit and integration tests. I packaged services in
-                  Docker and supported the CI/CD pipelines.
+                  I developed a layered .NET 6 API with JWT, cookie and session authentication. I used Autofac
+                  for dependency injection, FluentValidation for input checks and AutoMapper to map objects
+                  between layers.
+                </li>
+                <li>
+                  I implemented Repository and Unit of Work with EF Core, added in-memory caching and wrote unit
+                  and integration tests. I built Bootstrap interfaces with AJAX, packaged services in Docker and
+                  supported CI/CD pipelines.
                 </li>
               </ul>
               <div class="tags">
-                <span>ASP.NET Core</span><span>EF Core</span><span>JWT</span><span>Docker</span>
+                <span>ASP.NET Core</span><span>EF Core</span><span>JWT</span><span>Autofac</span
+                ><span>xUnit</span><span>Docker</span>
               </div>
             </div>
           </details>
           <details class="job">
             <summary>
-              <span class="date">Jun 2021 – Jan 2022</span
+              <span class="date">2021 – Jan 2022</span
               ><span class="role"
-                ><span class="firm">Web Services Pros</span><span>Software Engineer</span></span
+                ><span class="firm">Web Services Pros</span><span>Junior Software Developer</span
+                ><small>Internship followed by a full-time role in September 2021</small></span
               ><span class="plus"
                 ><svg
                   height="21"
@@ -490,16 +538,100 @@
             <div class="job-text">
               <ul>
                 <li>
-                  I integrated e-commerce services with SAP, Sage and QuickBooks and resolved issues in
-                  distributed web services. I developed C# and Node.js services backed by SQL Server and
-                  MongoDB, and packaged them in Docker for AWS.
+                  I worked on Promo Link, a cloud middleware platform connecting suppliers and distributors. I
+                  integrated SAP, Sage, ShopWorks and QuickBooks using REST APIs and helped trading partners
+                  exchange orders, shipment notices, invoices and acknowledgments using EDI 850, 856, 810 and
+                  997.
+                </li>
+                <li>
+                  I developed C# and Node.js services backed by SQL Server and MongoDB, fixed defects in
+                  distributed web services and packaged applications in Docker for AWS. I also contributed to a
+                  JavaScript payment library.
                 </li>
               </ul>
               <div class="tags">
-                <span>C#</span><span>Node.js</span><span>SQL Server</span><span>MongoDB</span><span>AWS</span>
+                <span>C#</span><span>Node.js</span><span>SQL Server</span><span>MongoDB</span><span>EDI</span
+                ><span>AWS</span>
               </div>
             </div>
           </details>
+        </div>
+      </section>
+      <section id="ai" class="wrap part">
+        <div class="section-head">
+          <h2>
+            <svg
+              height="21"
+              width="21"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <use href="#i-flow" /></svg
+            >AI engineering
+          </h2>
+        </div>
+        <div class="case-panel">
+          <div class="overline">Ford Otosan · MEGA AI · CORTEX</div>
+          <h3>What explains a price difference?</h3>
+          <p>
+            Procurement teams need to see which records support a price difference before acting on it. I led
+            the design of a .NET backend that connects batch jobs, n8n workflows and Azure AI Foundry. The
+            system helps teams verify discrepancies, interpret them with AI and normalize the data behind them.
+          </p>
+          <ol class="ai-flow">
+            <li>
+              <span class="stage">01</span>
+              <h4>Context engineering</h4>
+              <p>
+                I use vector search to retrieve relevant source records. The RAG pipeline supplies those records
+                as context for each model call.
+              </p>
+            </li>
+            <li>
+              <span class="stage">02</span>
+              <h4>Prompt engineering</h4>
+              <p>
+                I design prompts that tie the explanation to the retrieved evidence. I tune the instructions and
+                the context together to manage inference costs.
+              </p>
+            </li>
+            <li>
+              <span class="stage">03</span>
+              <h4>Validation and audit</h4>
+              <p>
+                I validate model outputs against the source records. Authorization and audit controls let the
+                team trace model calls and review the results.
+              </p>
+            </li>
+          </ol>
+          <div class="outcome">
+            <strong>~40%</strong>
+            <p>Estimated improvement in development efficiency for these workflows.</p>
+          </div>
+        </div>
+        <div class="extra">
+          <div>
+            <h3>Coding agents and reusable skills</h3>
+            <p>
+              I design reusable skills for implementation, testing and validation. For each stage I refine the
+              prompt, select relevant code context and specify what the agent should return for review. I run
+              agents in parallel and use Codex and GitHub Copilot to generate .NET tests and resolve SonarQube
+              and Checkmarx findings. I have also evaluated Cursor and DeepSeek in these workflows.
+            </p>
+          </div>
+          <div>
+            <h3>Automation for engineering teams</h3>
+            <p>
+              I built Power Automate workflows that use AI to analyze incoming email and notify teams in
+              Microsoft Teams. I also automated production issue tracking. For documentation, I used Playwright
+              and the GitHub Copilot SDK to turn refinement notes into Confluence pages.
+            </p>
+          </div>
         </div>
       </section>
       <section class="wrap part" id="projects">
@@ -616,16 +748,16 @@
             </article>
             <article class="project" id="project-2" aria-labelledby="link-2">
               <div class="overline">Ford Otosan · MEGA AI</div>
-              <h3>Investigating price discrepancies</h3>
+              <h3>From a pricing batch to a verifiable answer</h3>
               <p>
-                For CORTEX, part of MEGA AI, I designed a .NET backend that coordinates batch jobs, n8n
-                workflows and model calls in Azure AI Foundry. It gives business teams a way to verify price
-                differences, use AI to interpret them and normalize the underlying data.
+                I designed how .NET services exchange information with n8n workflows. The backend coordinates
+                batch processing and model calls in Azure AI Foundry so business users can review price
+                differences and normalize records.
               </p>
               <p>
-                I built retrieval-augmented generation (RAG) pipelines that use vector search to retrieve
-                relevant context. I added output validation and audit controls so the team could review what the
-                model returned. We estimated a 40% improvement in development efficiency for these workflows.
+                A price explanation is useful only if the team can check it. I connected vector search with
+                output validation and kept an audit trail for model calls.
+                <a class="inline-link" href="#ai">Explore the CORTEX workflow</a>
               </p>
               <div class="tags">
                 <span>.NET</span><span>n8n</span><span>Azure AI Foundry</span><span>RAG</span>
@@ -640,12 +772,13 @@
                 extension that flags unsafe SQL and performance risks before a merge.
               </p>
               <p>
-                I designed and optimized reusable agent skills for implementation, testing and validation. I ran
-                coding agents in parallel and used Codex and GitHub Copilot to generate .NET tests and address
-                SonarQube and Checkmarx findings. I also evaluated Cursor and DeepSeek in these workflows.
+                I added branch and release management for Azure DevOps, with Oracle table inspection and
+                dependency tracking in the editor. I also developed a .NET Core test generator to automate
+                repetitive unit test setup.
               </p>
               <div class="tags">
-                <span>VS Code</span><span>Git</span><span>Azure DevOps</span><span>YAML</span><span>Codex</span>
+                <span>VS Code</span><span>Git</span><span>Azure DevOps</span><span>YAML</span
+                ><span>Oracle</span>
               </div>
             </article>
           </div>
@@ -736,6 +869,20 @@
               a car rental application.
             </p>
           </div>
+          <div>
+            <h3>Personalized meal planning</h3>
+            <p>
+              I built an AI-assisted application that uses recommendation logic to generate personalized meal
+              plans.
+            </p>
+          </div>
+          <div>
+            <h3>Configurable business rules</h3>
+            <p>
+              I built a rule engine so teams could adjust business logic without editing application code. I
+              also developed a custom .NET object mapper to replace AutoMapper and reduce licensing costs.
+            </p>
+          </div>
         </div>
       </section>
       <section class="wrap part" id="skills">
@@ -759,28 +906,36 @@
         <div class="groups">
           <div>
             <h3>Backend & APIs</h3>
-            <p>C#, .NET Core, ASP.NET Core, ASP.NET MVC, Entity Framework Core, Node.js, Python, JWT</p>
+            <p>
+              C#, .NET 8, ASP.NET Core, ASP.NET MVC, .NET Framework 4.8, Web Forms, EF Core, REST, JSON, XML,
+              JWT, Node.js, Java, Spring Boot, Python
+            </p>
           </div>
           <div>
             <h3>Frontend</h3>
-            <p>React, Vue.js, TypeScript, JavaScript, DevExpress</p>
+            <p>
+              React, Vue.js, TypeScript, JavaScript, Angular, DevExpress, HTML, CSS, Bootstrap, jQuery, AJAX
+            </p>
           </div>
           <div>
             <h3>System design</h3>
-            <p>Microservices, modular monoliths, CQRS, distributed systems, background workers, SOLID</p>
+            <p>
+              Clean Architecture, microservices, modular monoliths, event-driven architecture, CQRS, MediatR,
+              SOLID, dependency injection, Autofac, FluentValidation, AutoMapper
+            </p>
           </div>
           <div>
             <h3>Data & messaging</h3>
             <p>
-              SQL Server, Oracle, PL/SQL, PostgreSQL, MongoDB, MySQL, Redis, RabbitMQ, MassTransit, Hangfire,
-              Control-M
+              Oracle, PL/SQL, SQL Server, PostgreSQL, MySQL, SQLite, MongoDB, Redis, RabbitMQ, MassTransit,
+              Hangfire, Control-M, SSRS
             </p>
           </div>
           <div>
             <h3>Cloud & delivery</h3>
             <p>
-              AWS (EC2, S3, SQS, ELB, CloudWatch), Azure, Azure DevOps, Docker, Git, CI/CD, YAML, Bash, ELK
-              Stack, Grafana
+              Azure, AWS (EC2, S3, ELB, SQS, CloudWatch), Azure DevOps, Git, CI/CD, Docker, Jenkins, YAML, Bash,
+              PowerShell, DBmaestro
             </p>
           </div>
           <div>
@@ -788,10 +943,19 @@
             <p>xUnit, NUnit, Moq, Playwright, SonarQube, Checkmarx, SAST, SCA</p>
           </div>
           <div>
+            <h3>Observability</h3>
+            <p>Elasticsearch, Logstash, Kibana, SolarWinds, Grafana, Winston</p>
+          </div>
+          <div>
             <h3>AI & automation</h3>
             <p>
-              Azure AI Foundry, n8n, RAG, GitHub Copilot, Codex, Cursor, DeepSeek, Antigravity, Power Automate
+              Azure AI Foundry, n8n, RAG, LLM orchestration, vector search, prompt engineering, context
+              engineering, Codex, GitHub Copilot, Cursor, DeepSeek, Antigravity, ChatGPT, Power Automate
             </p>
+          </div>
+          <div>
+            <h3>Machine learning</h3>
+            <p>Python, scikit-learn, NumPy, Matplotlib, Seaborn</p>
           </div>
         </div>
       </section>
@@ -819,7 +983,8 @@
             <p>
               I work with analysts and product owners to review HOPEX diagrams, assess Figma designs and turn
               requirements into implementation and test plans. In architecture reviews, I presented memory usage
-              across four database engines under OLTP and OLAP workloads to explain how each option scales.
+              for PostgreSQL, MySQL, SQL Server and Oracle under OLTP and OLAP workloads to explain how each
+              option scales.
             </p>
           </div>
           <div>
@@ -841,17 +1006,16 @@
             </p>
           </div>
           <div>
-            <h3>Tools for delivery teams</h3>
+            <h3>Releases and observability</h3>
             <p>
-              I built a rule engine so teams could change business rules without editing code. I also replaced
-              AutoMapper with a custom .NET object mapper to reduce licensing costs. Using Playwright and the
-              GitHub Copilot SDK, I turned refinement notes into Confluence documentation. I automated
-              production issue tracking with Power Automate.
+              I use Azure DevOps pipelines to promote changes through development, test, UAT, staging and
+              production. I inspect application logs in Elasticsearch and Kibana, monitor systems with
+              SolarWinds and use TOAD and DBeaver to investigate Oracle issues.
             </p>
           </div>
         </div>
       </section>
-      <section class="wrap part" id="writing">
+      <section class="wrap part bk-archive" id="writing" data-bk-locale="en">
         <div class="section-head">
           <h2>
             <svg
@@ -860,7 +1024,7 @@
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              stroke-width="1.8"
+              stroke-width="1.7"
               stroke-linecap="round"
               stroke-linejoin="round"
               aria-hidden="true"
@@ -868,34 +1032,1740 @@
               <use href="#i-book" /></svg
             >Technical writing
           </h2>
-          <a href="https://medium.com/@BerkayKulak" class="text-link" target="_blank" rel="noopener noreferrer"
-            >All on Medium</a
+          <a class="text-link" href="https://medium.com/@BerkayKulak" target="_blank" rel="noopener noreferrer"
+            >Medium profile<span aria-hidden="true">↗</span></a
           >
         </div>
-        <p>
-          I’ve published over 100 articles on .NET, distributed systems, cloud infrastructure and data
-          processing.
+        <p class="bk-intro">
+          I’ve published 111 articles in English and Turkish on .NET, distributed systems, cloud infrastructure
+          and data processing.
         </p>
-        <a
-          href="https://medium.com/@BerkayKulak/local-cqrs-mediator-with-pipeline-behaviors-bc3eb9db543e"
-          class="article"
-          target="_blank"
-          rel="noopener noreferrer"
-          ><strong>Local CQRS/Mediator with pipeline behaviors</strong><span>English</span></a
-        ><a
-          href="https://medium.com/@BerkayKulak/b%C3%BCy%C3%BCk-%C3%B6l%C3%A7ekli-sistemlerin-yaz%C4%B1l%C4%B1m-mimarisi-ve-teknolojisi-2-%C3%B6l%C3%A7eklenebilirlik-ae923524aaa4"
-          class="article"
-          target="_blank"
-          rel="noopener noreferrer"
-          ><strong>Büyük Ölçekli Sistemlerin Yazılım Mimarisi ve Teknolojisi 2 — Ölçeklenebilirlik</strong
-          ><span>Turkish</span></a
-        ><a
-          href="https://medium.com/@BerkayKulak/elasticsearch-veri-arama-4-c84eb23318db"
-          class="article"
-          target="_blank"
-          rel="noopener noreferrer"
-          ><strong>Elasticsearch Veri Arama 4</strong><span>Turkish</span></a
-        >
+        <div class="bk-widget" hidden>
+          <div class="bk-filters" role="group" aria-label="Technical writing">
+            <label class="bk-query">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <circle cx="10.5" cy="10.5" r="7" />
+                <path d="m16 16 5 5" />
+              </svg>
+              <input
+                type="search"
+                aria-label="Search articles"
+                placeholder="Search articles"
+                spellcheck="false"
+                autocomplete="off"
+              />
+            </label>
+            <select data-bk-filter="topic" aria-label="All topics">
+              <option value="">All topics</option>
+              <option value="Architecture &amp; design">Architecture &amp; design</option>
+              <option value="AWS">AWS</option>
+              <option value="C# &amp; .NET">C# &amp; .NET</option>
+              <option value="Databases">Databases</option>
+              <option value="Docker &amp; Kubernetes">Docker &amp; Kubernetes</option>
+              <option value="Elasticsearch">Elasticsearch</option>
+              <option value="Git &amp; Linux">Git &amp; Linux</option>
+              <option value="JavaScript &amp; Node.js">JavaScript &amp; Node.js</option>
+              <option value="TensorFlow Lite">TensorFlow Lite</option>
+              <option value="Web development">Web development</option></select
+            ><select data-bk-filter="language" aria-label="All languages">
+              <option value="">All languages</option>
+              <option value="en">English</option>
+              <option value="tr">Turkish</option>
+            </select>
+          </div>
+          <div class="bk-feedback">
+            <span role="status" aria-live="polite" aria-atomic="true"></span>
+            <button type="button" data-bk-action="clear" hidden>Clear filters</button>
+          </div>
+        </div>
+        <ul class="bk-results" role="list" aria-label="Technical writing">
+          <li data-topic="C# &amp; .NET" data-language="en">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/local-cqrs-mediator-with-pipeline-behaviors-bc3eb9db543e"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2025-11-06">6 Nov 2025</time
+              ><strong lang="en">Local CQRS/Mediator with pipeline behaviors</strong
+              ><span class="bk-detail">C# &amp; .NET<span class="bk-language">English</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="C# &amp; .NET" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/mediator-pattern-nedir-ne-i%CC%87%C5%9Fe-yarar-ve-neden-kullanmal%C4%B1y%C4%B1z-7d092f4c4129"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2025-03-16">16 Mar 2025</time
+              ><strong lang="tr">Mediator Pattern Nedir, Ne İşe Yarar ve Neden Kullanmalıyız?</strong
+              ><span class="bk-detail">C# &amp; .NET<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="en">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/what-is-the-chain-of-responsibility-pattern-behavioral-30a717661660"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2024-10-28">28 Oct 2024</time
+              ><strong lang="en">What is the Chain of Responsibility Pattern? (Behavioral)</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">English</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/b%C3%BCy%C3%BCk-%C3%B6l%C3%A7ekli-sistemlerin-yaz%C4%B1l%C4%B1m-mimarisi-ve-teknolojisi-6-technology-stack-34d9682c901"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-04-02">2 Apr 2023</time
+              ><strong lang="tr"
+                >Büyük Ölçekli Sistemlerin Yazılım Mimarisi ve Teknolojisi 6— Technology Stack</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/b%C3%BCy%C3%BCk-%C3%B6l%C3%A7ekli-sistemlerin-yaz%C4%B1l%C4%B1m-mimarisi-ve-teknolojisi-5-deployment-d9bd67d5e260"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-04-02">2 Apr 2023</time
+              ><strong lang="tr">Büyük Ölçekli Sistemlerin Yazılım Mimarisi ve Teknolojisi 5— Deployment</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/b%C3%BCy%C3%BCk-%C3%B6l%C3%A7ekli-sistemlerin-yaz%C4%B1l%C4%B1m-mimarisi-ve-teknolojisi-4-g%C3%BCvenlik-24a8cf4095a3"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-04-02">2 Apr 2023</time
+              ><strong lang="tr">Büyük Ölçekli Sistemlerin Yazılım Mimarisi ve Teknolojisi 4— Güvenlik</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/b%C3%BCy%C3%BCk-%C3%B6l%C3%A7ekli-sistemlerin-yaz%C4%B1l%C4%B1m-mimarisi-ve-teknolojisi-3-reliability-c1b9e3b11483"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-04-01">1 Apr 2023</time
+              ><strong lang="tr"
+                >Büyük Ölçekli Sistemlerin Yazılım Mimarisi ve Teknolojisi 3— Reliability</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/b%C3%BCy%C3%BCk-%C3%B6l%C3%A7ekli-sistemlerin-yaz%C4%B1l%C4%B1m-mimarisi-ve-teknolojisi-2-%C3%B6l%C3%A7eklenebilirlik-ae923524aaa4"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-04-01">1 Apr 2023</time
+              ><strong lang="tr"
+                >Büyük Ölçekli Sistemlerin Yazılım Mimarisi ve Teknolojisi 2— Ölçeklenebilirlik</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/b%C3%BCy%C3%BCk-%C3%B6l%C3%A7ekli-sistemlerin-yaz%C4%B1l%C4%B1m-mimarisi-ve-teknolojisi-1-performans-859b37797847"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-30">30 Mar 2023</time
+              ><strong lang="tr"
+                >Büyük Ölçekli Sistemlerin Yazılım Mimarisi ve Teknolojisi 1 — Performans</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-virtual-private-cloud-vpc-detayl%C4%B1-anlat%C4%B1m-1dfcb0812319"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-28">28 Mar 2023</time
+              ><strong lang="tr">AWS Virtual Private Cloud (VPC) — Detaylı Anlatım</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Elasticsearch" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/elasticsearch-aggregations-7-bb1d14844297"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-27">27 Mar 2023</time
+              ><strong lang="tr">Elasticsearch Aggregations— 7</strong
+              ><span class="bk-detail">Elasticsearch<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Elasticsearch" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/elasticsearch-sorgu-sonu%C3%A7lar%C4%B1n%C4%B1-kontrol-etmek-6-cc588018572c"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-27">27 Mar 2023</time
+              ><strong lang="tr">Elasticsearch Sorgu Sonuçlarını Kontrol Etmek— 6</strong
+              ><span class="bk-detail">Elasticsearch<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Elasticsearch" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/elasticsearch-birle%C5%9Ftirme-sorgular%C4%B1-5-78f1b1adcdaf"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-27">27 Mar 2023</time
+              ><strong lang="tr">Elasticsearch Birleştirme Sorguları — 5</strong
+              ><span class="bk-detail">Elasticsearch<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Elasticsearch" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/elasticsearch-veri-arama-4-c84eb23318db"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-26">26 Mar 2023</time
+              ><strong lang="tr">Elasticsearch Veri Arama— 4</strong
+              ><span class="bk-detail">Elasticsearch<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Elasticsearch" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/elasticsearch-mapping-ve-analiz-3-2d463973b8da"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-25">25 Mar 2023</time
+              ><strong lang="tr">Elasticsearch Mapping ve Analiz— 3</strong
+              ><span class="bk-detail">Elasticsearch<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Elasticsearch" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/elasticsearch-belgeleri-y%C3%B6netmek-2-d89d521828d8"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-19">19 Mar 2023</time
+              ><strong lang="tr">Elasticsearch Belgeleri Yönetmek— 2</strong
+              ><span class="bk-detail">Elasticsearch<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Elasticsearch" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/elasticsearch-temel-anlat%C4%B1m-1-6bc470402039"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-19">19 Mar 2023</time
+              ><strong lang="tr">Elasticsearch Temel Anlatım — 1</strong
+              ><span class="bk-detail">Elasticsearch<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-organizations-e534ef09948"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-19">19 Mar 2023</time><strong lang="tr">AWS Organizations</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-storage-gateway-a210d7e1ace6"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-19">19 Mar 2023</time><strong lang="tr">AWS Storage Gateway</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-snowball-e2e178551b5d"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-19">19 Mar 2023</time><strong lang="tr">AWS Snowball</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-directory-service-b5264a5226d6"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-19">19 Mar 2023</time><strong lang="tr">AWS Directory Service</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-key-management-service-kms-d3a97f45fc86"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-19">19 Mar 2023</time
+              ><strong lang="tr">AWS Key Management Service (KMS)</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-config-225ba0618d44"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-18">18 Mar 2023</time><strong lang="tr">AWS Config</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-opswork-260c12a21fb4"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-18">18 Mar 2023</time><strong lang="tr">AWS OpsWork</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-kinesis-f0393f6bb7a8"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-18">18 Mar 2023</time><strong lang="tr">AWS Kinesis</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-simple-email-service-ses-7c14e03274a2"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-18">18 Mar 2023</time
+              ><strong lang="tr">AWS Simple Email Service (SES)</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/amazon-simple-workflow-service-swf-a6648bac3154"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-18">18 Mar 2023</time
+              ><strong lang="tr">Amazon Simple Workflow Service (SWF)</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-simple-queue-service-sqs-8681f7cacb52"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-18">18 Mar 2023</time
+              ><strong lang="tr">AWS Simple Queue Service (SQS)</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-simple-notification-service-sns-f76d1827ada4"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-18">18 Mar 2023</time
+              ><strong lang="tr">AWS Simple Notification Service (SNS)</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-cloudformation-10f697d98eb5"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-16">16 Mar 2023</time><strong lang="tr">AWS CloudFormation</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-cloudtrail-41d45d02744d"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-16">16 Mar 2023</time><strong lang="tr">AWS CloudTrail</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-cloudwatch-detayl%C4%B1-anlat%C4%B1m-88bebbf5c15a"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-16">16 Mar 2023</time
+              ><strong lang="tr">AWS CloudWatch — Detaylı Anlatım</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-cloudfront-detayl%C4%B1-anlat%C4%B1m-8babed1cb75f"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-16">16 Mar 2023</time
+              ><strong lang="tr">AWS CloudFront — Detaylı Anlatım</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-direct-connect-nedir-1824bd666157"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-16">16 Mar 2023</time><strong lang="tr">AWS Direct Connect Nedir</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-elastic-file-system-efs-detayl%C4%B1-anlat%C4%B1m-3b7fe45a4951"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-16">16 Mar 2023</time
+              ><strong lang="tr">AWS Elastic File System (EFS) — Detaylı Anlatım</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-glacier-87f7fd2274f2"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-15">15 Mar 2023</time><strong lang="tr">AWS Glacier</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-fatura-alarm%C4%B1-olu%C5%9Fturma-90d9facc29cb"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-15">15 Mar 2023</time
+              ><strong lang="tr">AWS Fatura Alarmı Oluşturma</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Docker &amp; Kubernetes" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/kubernetes-geni%C5%9F-anlat%C4%B1m-volumes-secret-configmap-node-affinity-statefulset-storage-class-cae966509bb2"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-11">11 Mar 2023</time
+              ><strong lang="tr"
+                >Kubernetes Geniş Anlatım (Volumes, Secret, ConfigMap, Node Affinity, StatefulSet, Storage
+                Class, CronJob, Ingress … etc)</strong
+              ><span class="bk-detail">Docker &amp; Kubernetes<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Docker &amp; Kubernetes" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/kubernetes-101-pod-d50cf55d2c7a"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-08">8 Mar 2023</time><strong lang="tr">Kubernetes 101— Pod</strong
+              ><span class="bk-detail">Docker &amp; Kubernetes<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Docker &amp; Kubernetes" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/kubernetes-kubectl-nedir-3abb14da1413"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-06">6 Mar 2023</time><strong lang="tr">Kubernetes — Kubectl Nedir</strong
+              ><span class="bk-detail">Docker &amp; Kubernetes<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Docker &amp; Kubernetes" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/kubernetes-nedir-temel-anlat%C4%B1m-458c08fc0e1d"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-04">4 Mar 2023</time
+              ><strong lang="tr">Kubernetes Nedir Temel Anlatım</strong
+              ><span class="bk-detail">Docker &amp; Kubernetes<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-s3-bucket-kullanarak-express-js-uygulamas%C4%B1nda-%C3%A7oklu-resim-y%C3%BCklemek-ve-silmek-929a27cf49b7"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-04">4 Mar 2023</time
+              ><strong lang="tr"
+                >AWS S3 Bucket Kullanarak Express.js Uygulamasında Çoklu Resim Yüklemek ve Silmek</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/nodejs-uygulamalar%C4%B1nda-sayfalama-s%C4%B1ralama-ve-arama-operasyonlar%C4%B1-nas%C4%B1l-yap%C4%B1l%C4%B1r-versiyon-3-c703309f8eaa"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-04">4 Mar 2023</time
+              ><strong lang="tr"
+                >NodeJs Uygulamalarında Sayfalama, Sıralama ve Arama Operasyonları Nasıl Yapılır — Versiyon 3
+                (Kütüphanemizi Yazıyoruz)</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/nodejs-uygulamalar%C4%B1nda-sayfalama-s%C4%B1ralama-ve-arama-operasyonlar%C4%B1-nas%C4%B1l-yap%C4%B1l%C4%B1r-versiyon-2-8ae04f2b0a51"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-04">4 Mar 2023</time
+              ><strong lang="tr"
+                >NodeJs Uygulamalarında Sayfalama, Sıralama ve Arama Operasyonları Nasıl Yapılır — Versiyon 2
+                (İlişkili Şemalar Üzerinden)</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/nodejs-uygulamalar%C4%B1nda-sayfalama-s%C4%B1ralama-ve-arama-operasyonlar%C4%B1-nas%C4%B1l-yap%C4%B1l%C4%B1r-versiyon-1-tek-7789144c5575"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-04">4 Mar 2023</time
+              ><strong lang="tr"
+                >NodeJs Uygulamalarında Sayfalama, Sıralama ve Arama Operasyonları Nasıl Yapılır — Versiyon 1
+                (Tek Şema Üzerinden)</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Databases" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/mongodb-operatorleri-3-aggregation-pipeline-stages-f6b2850e44a"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-02">2 Mar 2023</time
+              ><strong lang="tr">MongoDB Operatorleri 3 — Aggregation Pipeline Stages</strong
+              ><span class="bk-detail">Databases<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Databases" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/mongodb-operatorleri-2-update-operatorleri-d436f8562b7"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-02">2 Mar 2023</time
+              ><strong lang="tr">MongoDB Operatorleri 2— Update Operatorleri</strong
+              ><span class="bk-detail">Databases<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Databases" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/mongodb-operatorleri-1-query-ve-projection-operatorleri-51267c6e9c6c"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-02">2 Mar 2023</time
+              ><strong lang="tr">MongoDB Operatorleri 1— Query ve Projection Operatorleri</strong
+              ><span class="bk-detail">Databases<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Databases" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/mongodb-veri-modelleme-3aa8e989bf12"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-03-02">2 Mar 2023</time><strong lang="tr">MongoDB Veri Modelleme</strong
+              ><span class="bk-detail">Databases<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Docker &amp; Kubernetes" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/docker-compose-a96fc0f1e5a1"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-28">28 Feb 2023</time><strong lang="tr">Docker Compose</strong
+              ><span class="bk-detail">Docker &amp; Kubernetes<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Docker &amp; Kubernetes" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/docker-image-ve-registry-al%C4%B1%C5%9Ft%C4%B1rmalar-57fc258c4be4"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-27">27 Feb 2023</time
+              ><strong lang="tr">Docker Image ve Registry — Alıştırmalar</strong
+              ><span class="bk-detail">Docker &amp; Kubernetes<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Docker &amp; Kubernetes" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/docker-image-ve-registry-%C3%B6rnekler-ile-anlat%C4%B1m-658f029d8df7"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-26">26 Feb 2023</time
+              ><strong lang="tr">Docker Image ve Registry — Örnekler ile Anlatım</strong
+              ><span class="bk-detail">Docker &amp; Kubernetes<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Docker &amp; Kubernetes" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/docker-102-al%C4%B1%C5%9Ft%C4%B1rmalar-cebb672393d1"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-26">26 Feb 2023</time><strong lang="tr">Docker 102 — Alıştırmalar</strong
+              ><span class="bk-detail">Docker &amp; Kubernetes<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Docker &amp; Kubernetes" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/docker-102-container-15ee079e91e2"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-26">26 Feb 2023</time><strong lang="tr">Docker 102 — Container</strong
+              ><span class="bk-detail">Docker &amp; Kubernetes<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Docker &amp; Kubernetes" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/docker-101-al%C4%B1%C5%9Ft%C4%B1rmalar-a47d8d6ebdb6"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-23">23 Feb 2023</time><strong lang="tr">Docker 101 — Alıştırmalar</strong
+              ><span class="bk-detail">Docker &amp; Kubernetes<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Docker &amp; Kubernetes" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/docker-101-container-d53dc2a7f86e"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-22">22 Feb 2023</time><strong lang="tr">Docker 101 — Container</strong
+              ><span class="bk-detail">Docker &amp; Kubernetes<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Docker &amp; Kubernetes" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/docker-giri%C5%9F-d%C3%BCzeyinde-anlat%C4%B1m-557e0323d39e"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-21">21 Feb 2023</time
+              ><strong lang="tr">Docker — Giriş Düzeyinde Anlatım</strong
+              ><span class="bk-detail">Docker &amp; Kubernetes<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-simple-email-service-ses-detayl%C4%B1-anlat%C4%B1m-96461db82da8"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-20">20 Feb 2023</time
+              ><strong lang="tr">AWS Simple Email Service (SES) -Detaylı Anlatım</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-javascript-ile-lambda-fonksiyonlar%C4%B1-kullan%C4%B1m%C4%B1-bc9dcdbe89f7"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-20">20 Feb 2023</time
+              ><strong lang="tr">AWS — JavaScript ile Lambda Fonksiyonları Kullanımı</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-nodejs-elastic-beanstalk-code-pipeline-route53-rds-bb78668a7bb0"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-20">20 Feb 2023</time
+              ><strong lang="tr">AWS — NodeJS, Elastic Beanstalk, Code Pipeline, Route53 &amp; RDS</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-elastic-load-balance-elb-ile-route53-acm-detayl%C4%B1-anlat%C4%B1m-328c24d56968"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-19">19 Feb 2023</time
+              ><strong lang="tr">AWS Elastic Load Balance (ELB) ile Route53 &amp; ACM — Detaylı Anlatım</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-nodejs-uygulamas%C4%B1n%C4%B1-rds-ve-ec2-ile-deploy-etmek-25b35cb6b033"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-19">19 Feb 2023</time
+              ><strong lang="tr">AWS — NodeJS Uygulamasını RDS ve EC2 ile Deploy Etmek</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-ec2-detayl%C4%B1-anlat%C4%B1m-2c9bb0a40af2"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-17">17 Feb 2023</time><strong lang="tr">AWS EC2 — Detaylı Anlatım</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-rds-detayl%C4%B1-anlat%C4%B1m-1c8e33c2269d"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-12">12 Feb 2023</time><strong lang="tr">AWS RDS — Detaylı Anlatım</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-s3-detayl%C4%B1-anlat%C4%B1m-e2424c2d084d"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-06">6 Feb 2023</time><strong lang="tr">AWS S3 — Detaylı Anlatım</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-elasticcache-detayl%C4%B1-anlat%C4%B1m-7dc7efd14649"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-04">4 Feb 2023</time
+              ><strong lang="tr">AWS ElasticCache — Detaylı Anlatım</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-dynamodb-detayl%C4%B1-anlat%C4%B1m-f205451d4ba8"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-04">4 Feb 2023</time
+              ><strong lang="tr">AWS DynamoDB — Detaylı Anlatım</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="AWS" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/aws-iam-detayl%C4%B1-anlat%C4%B1m-1e33cd2fe9c2"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-02-03">3 Feb 2023</time><strong lang="tr">AWS IAM — Detaylı Anlatım</strong
+              ><span class="bk-detail">AWS<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="C# &amp; .NET" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/ref-ve-out-anahtar-kelimeleri-nedir-3663e659c9b3"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-01-31">31 Jan 2023</time
+              ><strong lang="tr">Ref ve Out Anahtar Kelimeleri Nedir ?</strong
+              ><span class="bk-detail">C# &amp; .NET<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="C# &amp; .NET" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/delegate-nedir-kullan%C4%B1m-senaryolar%C4%B1-nelerdir-61604291552a"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-01-31">31 Jan 2023</time
+              ><strong lang="tr">Delegate Nedir ? Kullanım Senaryoları Nelerdir ?</strong
+              ><span class="bk-detail">C# &amp; .NET<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/builder-pattern-nedir-4bc148b1fed0"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-01-31">31 Jan 2023</time><strong lang="tr">Builder Pattern Nedir ?</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Databases" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/sql-ve-nosql-farklar%C4%B1-nelerdir-bc324809c0be"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-01-31">31 Jan 2023</time
+              ><strong lang="tr">SQL ve NOSQL Farkları Nelerdir ?</strong
+              ><span class="bk-detail">Databases<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/observable-pattern-nedir-cdb2a6b114ff"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-01-31">31 Jan 2023</time
+              ><strong lang="tr">Observable Pattern Nedir ?</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/dependency-injection-nedir-66fca9012296"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-01-31">31 Jan 2023</time
+              ><strong lang="tr">Dependency Injection Nedir ?</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Git &amp; Linux" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/git-nedir-git-komutlar%C4%B1-ne-i%CC%87%C5%9Fe-yarar-git-kullan%C4%B1m-senaryolar%C4%B1-nelerdir-556c33c59c5"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2023-01-31">31 Jan 2023</time
+              ><strong lang="tr"
+                >GIT Nedir ? GIT Komutları Ne İşe Yarar ? GIT Kullanım Senaryoları Nelerdir ?</strong
+              ><span class="bk-detail">Git &amp; Linux<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Git &amp; Linux" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/linux-a-hakim-olmak-terminal-3eda11429b87"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-10-13">13 Oct 2022</time
+              ><strong lang="tr">Linux’ a Hakim Olmak — Terminal</strong
+              ><span class="bk-detail">Git &amp; Linux<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/javascript-promise-race-kullan%C4%B1m%C4%B1-14da8abc2326"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-09-11">11 Sep 2022</time
+              ><strong lang="tr">JavaScript Promise.race Kullanımı</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/javascript-promise-all-ile-paralel-operasyonlar-4f557288dd1a"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-09-11">11 Sep 2022</time
+              ><strong lang="tr">JavaScript Promise.all ile Paralel Operasyonlar</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/abstract-factory-pattern-nedir-f8501240dabf"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-09-09">9 Sep 2022</time
+              ><strong lang="tr">Abstract Factory Pattern Nedir</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/express-middleware-72b931aba295"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-09-09">9 Sep 2022</time><strong lang="tr">Express Middleware</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/express-mongoose-one-to-many-i%CC%87stekleri-nas%C4%B1l-atar%C4%B1z-25556dbcd056"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-09-09">9 Sep 2022</time
+              ><strong lang="tr">Express/Mongoose One to Many İstekleri Nasıl Atarız ?</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/javascript-callback-promises-async-await-ab631facf3f9"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-09-08">8 Sep 2022</time
+              ><strong lang="tr">JavaScript — Callback &amp;&amp; Promises &amp;&amp; Async Await</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Databases" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/pl-sql-programlama-paketler-5002c0a2cb0a"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-09-07">7 Sep 2022</time
+              ><strong lang="tr">PL/SQL Programlama Paketler</strong
+              ><span class="bk-detail">Databases<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Databases" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/pl-sql-programlama-procedures-40ee431be68a"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-09-07">7 Sep 2022</time
+              ><strong lang="tr">PL/SQL Programlama Procedures</strong
+              ><span class="bk-detail">Databases<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Databases" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/pl-sql-programlama-triggers-9b4ac2c2bb69"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-09-07">7 Sep 2022</time
+              ><strong lang="tr">PL/SQL Programlama Triggers</strong
+              ><span class="bk-detail">Databases<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/prototype-design-pattern-nedir-9d923ba84b3a"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-31">31 Aug 2022</time
+              ><strong lang="tr">Prototype Design Pattern Nedir</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/factory-pattern-nedir-6ce5eebef920"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-31">31 Aug 2022</time><strong lang="tr">Factory Pattern Nedir</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/singleton-pattern-nedir-428c30f9acdc"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-31">31 Aug 2022</time><strong lang="tr">Singleton Pattern Nedir</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/s-o-l-i-d-prensipleri-nelerdir-503310dd3992"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-31">31 Aug 2022</time
+              ><strong lang="tr">S.O.L.I.D Prensipleri Nelerdir</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Architecture &amp; design" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/nesne-y%C3%B6nelimli-programlama-oop-nedir-konseptleri-hakk%C4%B1nda-detayl%C4%B1-bilgiler-37df7a65973c"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-31">31 Aug 2022</time
+              ><strong lang="tr"
+                >Nesne Yönelimli Programlama (OOP) Nedir ? Konseptleri Hakkında Detaylı Bilgiler</strong
+              ><span class="bk-detail">Architecture &amp; design<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/javascript-map-filter-reduce-fonksiyonlar%C4%B1-a6dec63934f2"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-28">28 Aug 2022</time
+              ><strong lang="tr">JavaScript map() ,filter(), reduce fonksiyonları</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/javascript-closures-nedir-3f26b80fb530"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-28">28 Aug 2022</time><strong lang="tr">JavaScript Closures Nedir</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/javascript-bind-metodu-nedir-c7e9119dbb34"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-28">28 Aug 2022</time
+              ><strong lang="tr">JavaScript Bind Metodu Nedir</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/javascript-call-ve-apply-metodlar%C4%B1-nelerdir-12d3ddb4e37a"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-28">28 Aug 2022</time
+              ><strong lang="tr">JavaScript Call ve Apply Metodları Nelerdir</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/de%C4%9Fer-ve-referans-tipler-nedir-stack-ve-heap-aras%C4%B1ndaki-farklar-1680165bd5ba"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-28">28 Aug 2022</time
+              ><strong lang="tr">Değer ve Referans Tipler Nedir ? Stack Ve Heap Arasındaki Farklar</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/short-circuiting-and-nullish-coalescing-optional-chaining-2dc0ed484029"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-28">28 Aug 2022</time
+              ><strong lang="tr"
+                >Short Circuiting (&amp;&amp; and ||), Nullish Coalescing, Optional Chaining</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/javascript-rest-pattern-and-parameters-nedir-7c7b63f91cfe"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-28">28 Aug 2022</time
+              ><strong lang="tr">JavaScript Rest Pattern and Parameters Nedir</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/javascript-spread-operator-nedir-2e4185569672"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-28">28 Aug 2022</time
+              ><strong lang="tr">JavaScript Spread Operator (…) Nedir</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/destructuring-objects-nedir-e55d93f5cbe1"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-28">28 Aug 2022</time
+              ><strong lang="tr">JavaScript Destructuring Objects Nedir</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="JavaScript &amp; Node.js" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/javascript-destructuring-arrays-nedir-e2f93ad18b1d"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-28">28 Aug 2022</time
+              ><strong lang="tr">JavaScript Destructuring Arrays Nedir</strong
+              ><span class="bk-detail">JavaScript &amp; Node.js<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Databases" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/neden-oracle-oracle-veritaban%C4%B1-mimarisi-nas%C4%B1l-%C3%A7al%C4%B1%C5%9F%C4%B1r-d99a4c6ef245"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-08-13">13 Aug 2022</time
+              ><strong lang="tr">Neden Oracle ? Oracle Veritabanı Mimarisi Nasıl Çalışır ?</strong
+              ><span class="bk-detail">Databases<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="Web development" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/cookie-ve-session-nedir-bcd9e4e76b87"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-07-06">6 Jul 2022</time><strong lang="tr">Cookie ve Session Nedir ?</strong
+              ><span class="bk-detail">Web development<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="C# &amp; .NET" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/environment-kavram%C4%B1-asp-net-c5132fb9f7e4"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2022-02-28">28 Feb 2022</time
+              ><strong lang="tr">Environment Kavramı Asp.Net</strong
+              ><span class="bk-detail">C# &amp; .NET<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="C# &amp; .NET" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/asp-net-core-logging-nlog-kullan%C4%B1m%C4%B1-sql-server-logging-b743f455925f"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2021-12-18">18 Dec 2021</time
+              ><strong lang="tr">Asp.Net Core Logging &amp; NLog Kullanımı &amp; SQL Server Logging</strong
+              ><span class="bk-detail">C# &amp; .NET<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="C# &amp; .NET" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/asp-net-core-projelerinde-hata-y%C3%B6netimi-2a78dd19103d"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2021-12-15">15 Dec 2021</time
+              ><strong lang="tr">Asp.Net Core Projelerinde Hata Yönetimi</strong
+              ><span class="bk-detail">C# &amp; .NET<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="C# &amp; .NET" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/net-core-uygulamalar%C4%B1nda-hangfire-i%CC%87le-planlanm%C4%B1%C5%9F-arka-plan-i%CC%87%C5%9Flemleri-79039df99fed"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2021-12-13">13 Dec 2021</time
+              ><strong lang="tr">.Net Core Uygulamalarında Hangfire İle Planlanmış Arka Plan İşlemleri</strong
+              ><span class="bk-detail">C# &amp; .NET<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="C# &amp; .NET" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/smidge-k%C3%BCt%C3%BCphanesi-i%CC%87le-web-sayfalar%C4%B1m%C4%B1z%C4%B1-h%C4%B1zland%C4%B1ral%C4%B1m-9d0befe206f5"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2021-08-29">29 Aug 2021</time
+              ><strong lang="tr">Smidge Kütüphanesi İle Web Sayfalarımızı Hızlandıralım</strong
+              ><span class="bk-detail">C# &amp; .NET<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="C# &amp; .NET" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/asp-net-core-rate-limit-nedir-1eaa8de67e8b"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2021-08-21">21 Aug 2021</time
+              ><strong lang="tr">ASP.NET Core Rate Limit Nedir ?</strong
+              ><span class="bk-detail">C# &amp; .NET<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="TensorFlow Lite" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/tensorflow-lite-modelini-nvidia-jetson-nano-da-nas%C4%B1l-%C3%A7al%C4%B1%C5%9Ft%C4%B1r%C4%B1r%C4%B1z-c1567b0235c8"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2021-08-09">9 Aug 2021</time
+              ><strong lang="tr">TensorFlow Lite Modelini Nvidia Jetson Nano’ da nasıl çalıştırırız ?</strong
+              ><span class="bk-detail">TensorFlow Lite<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="C# &amp; .NET" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/asp-net-core-automapper-kullan%C4%B1m%C4%B1-84ca48123063"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2021-08-03">3 Aug 2021</time
+              ><strong lang="tr">Asp.Net Core AutoMapper Kullanımı</strong
+              ><span class="bk-detail">C# &amp; .NET<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li data-topic="C# &amp; .NET" data-language="tr">
+            <a
+              class="bk-entry"
+              href="https://medium.com/@BerkayKulak/asp-net-core-mvc-projesinde-fluent-validation-kullan%C4%B1m%C4%B1-2115a67c7ed7"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><time datetime="2021-07-17">17 Jul 2021</time
+              ><strong lang="tr">Asp.Net Core MVC Projesinde Fluent Validation Kullanımı</strong
+              ><span class="bk-detail">C# &amp; .NET<span class="bk-language">Turkish</span></span
+              ><span class="bk-arrow" aria-hidden="true">↗</span></a
+            >
+          </li>
+        </ul>
+        <div class="bk-actions" hidden>
+          <button type="button" data-bk-action="more">Show more</button>
+          <button type="button" data-bk-action="all">Show all</button>
+          <button type="button" data-bk-action="less">Show less</button>
+        </div>
+      </section>
+      <section class="wrap part bk-archive" id="certifications" data-bk-locale="en">
+        <div class="section-head">
+          <h2>
+            <svg
+              height="21"
+              width="21"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <use href="#i-award" /></svg
+            >Certificates &amp; awards
+          </h2>
+          <a
+            class="text-link"
+            href="https://www.linkedin.com/in/berkay-kulak-3442311b1/details/certifications/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >View on LinkedIn<span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <p class="bk-intro">43 certificates and awards from 9 institutions</p>
+        <div class="bk-widget" hidden>
+          <div class="bk-filters" role="group" aria-label="Certificates &amp; awards">
+            <label class="bk-query">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <circle cx="10.5" cy="10.5" r="7" />
+                <path d="m16 16 5 5" />
+              </svg>
+              <input
+                type="search"
+                aria-label="Search certificates and awards"
+                placeholder="Search certificates and awards"
+                spellcheck="false"
+                autocomplete="off"
+              />
+            </label>
+            <select data-bk-filter="issuer" aria-label="All issuers">
+              <option value="">All issuers</option>
+              <option value="Boenstitü">Boenstitü</option>
+              <option value="BTK Akademi">BTK Akademi</option>
+              <option value="Global AI Hub">Global AI Hub</option>
+              <option value="Jotform">Jotform</option>
+              <option value="Kocaeli Üniversitesi">Kocaeli Üniversitesi</option>
+              <option value="LinkedIn Learning">LinkedIn Learning</option>
+              <option value="Udemy">Udemy</option>
+              <option value="Yıldız Teknik Üniversitesi">Yıldız Teknik Üniversitesi</option>
+              <option value="Çankaya Üniversitesi">Çankaya Üniversitesi</option></select
+            ><select data-bk-filter="year" aria-label="All years">
+              <option value="">All years</option>
+              <option value="2022">2022</option>
+              <option value="2021">2021</option>
+            </select>
+          </div>
+          <div class="bk-feedback">
+            <span role="status" aria-live="polite" aria-atomic="true"></span>
+            <button type="button" data-bk-action="clear" hidden>Clear filters</button>
+          </div>
+        </div>
+        <ul class="bk-results" role="list" aria-label="Certificates &amp; awards">
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-11">Nov 2022</time><strong>Oracle Database 19c: Basic SQL</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-10">Oct 2022</time
+              ><strong>Advanced SQL: Logical Query Processing, Part 2</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-10">Oct 2022</time
+              ><strong>Advanced SQL: Logical Query Processing, Part 1</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-10">Oct 2022</time><strong>C# and .NET Essential Training</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-10">Oct 2022</time><strong>Learning C#</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-09">Sep 2022</time><strong>Oracle Database 12c: Advanced SQL</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-09">Sep 2022</time><strong>Learning ASP.NET</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-09">Sep 2022</time><strong>Learning .NET Programming</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-09">Sep 2022</time><strong>Oracle Database 19c: Advanced SQL</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-09">Sep 2022</time><strong>Oracle Database 19c: PL/SQL</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-09">Sep 2022</time><strong>Learning Oracle Database 19c</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-09">Sep 2022</time><strong>SQL Essential Training</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-09">Sep 2022</time><strong>Programming Foundations: Databases</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="Jotform" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-09">Sep 2022</time
+              ><strong>Jotform Internship Award - Best Enterprise Infrastructure Project</strong
+              ><span class="bk-detail">Jotform</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-09">Sep 2022</time><strong>Learning SQL Programming</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="LinkedIn Learning" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-09">Sep 2022</time><strong>Quick Start Guide to SQL</strong
+              ><span class="bk-detail">LinkedIn Learning</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-02">Feb 2022</time><strong>ASP.NET Core ile Design Patterns</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-02">Feb 2022</time
+              ><strong>ASP.NET Core 5 Katmanlı Mimari ile Blog Uygulaması 2 | .NET 5</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-02">Feb 2022</time><strong>.NET 5.0 ile Microservices</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-01">Jan 2022</time
+              ><strong>ASP.NET Core API (5.0) + Token Bazlı Kimlik Doğrulama (JWT)</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-01">Jan 2022</time><strong>ASP.NET Core Security (Güvenlik)</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-01">Jan 2022</time
+              ><strong>ASP.NET Core Üyelik Sistemi (ASP.NET Core Identity)</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-01">Jan 2022</time><strong>ASP.NET Core + SignalR</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-01">Jan 2022</time
+              ><strong>Unit Test Yazma - ASP.NET Core MVC/API (Sıfırdan)</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-01">Jan 2022</time
+              ><strong>ASP.NET Core Üyelik Sistemi (ASP.NET Core Identity) - 2</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2022">
+            <div class="bk-entry">
+              <time datetime="2022-01">Jan 2022</time><strong>ASP.NET Core + Redis/In-Memory</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-12">Dec 2021</time
+              ><strong>.NET Core Asenkron - Multithread Programlama (Task, TPL, PLINQ)</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-12">Dec 2021</time><strong>Web API Programming in ASP.NET Core 3.1</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-11">Nov 2021</time
+              ><strong>Kurumsal Mimaride MVC 5 ile Blog Projesi Geliştirelim</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-07">Jul 2021</time><strong>Mastering JSON using C#</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-06">Jun 2021</time
+              ><strong>.NET Core Developer - Bilmesi Gereken Kütüphaneler</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-05">May 2021</time
+              ><strong>ASP.NET Core 5.0 Katmanlı Mimari ile Blog Uygulaması | .NET 5</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-05">May 2021</time
+              ><strong>MVC 5 ile Sıfırdan Admin Panelli Dinamik CV Sitesi</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-05">May 2021</time><strong>ASP.NET MVC 5 ile Online Ticari Otomasyon</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-05">May 2021</time
+              ><strong>ASP.NET Bootstrap ile SQL Tabanlı Web Projeleri Geliştirin</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-05">May 2021</time><strong>ASP.NET Core API / Angular ile E-Ticaret</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+          <li data-issuer="Global AI Hub" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-04">Apr 2021</time
+              ><strong>Machine Learning - Model Training &amp; Deployment</strong
+              ><span class="bk-detail">Global AI Hub</span>
+            </div>
+          </li>
+          <li data-issuer="Kocaeli Üniversitesi" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-03">Mar 2021</time><strong>Kariyer Günleri</strong
+              ><span class="bk-detail">Kocaeli Üniversitesi</span>
+            </div>
+          </li>
+          <li data-issuer="Çankaya Üniversitesi" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-03">Mar 2021</time><strong>Kişisel Gelişim ve Kariyer Günleri</strong
+              ><span class="bk-detail">Çankaya Üniversitesi</span>
+            </div>
+          </li>
+          <li data-issuer="Yıldız Teknik Üniversitesi" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-03">Mar 2021</time><strong>16. İltek Günleri</strong
+              ><span class="bk-detail">Yıldız Teknik Üniversitesi</span>
+            </div>
+          </li>
+          <li data-issuer="BTK Akademi" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-03">Mar 2021</time><strong>Veri Bilimi İçin Python ve TensorFlow</strong
+              ><span class="bk-detail">BTK Akademi</span>
+            </div>
+          </li>
+          <li data-issuer="Boenstitü" data-year="2021">
+            <div class="bk-entry">
+              <time datetime="2021-03">Mar 2021</time><strong>C++ Programlama Eğitimi</strong
+              ><span class="bk-detail">Boenstitü</span>
+            </div>
+          </li>
+          <li data-issuer="Udemy" data-year="">
+            <div class="bk-entry">
+              <span class="bk-undated">Undated</span><strong>Angular 8 | 9 ile adım adım blog sitesi</strong
+              ><span class="bk-detail">Udemy</span>
+            </div>
+          </li>
+        </ul>
+        <div class="bk-actions" hidden>
+          <button type="button" data-bk-action="more">Show more</button>
+          <button type="button" data-bk-action="all">Show all</button>
+          <button type="button" data-bk-action="less">Show less</button>
+        </div>
       </section>
       <section class="wrap part education">
         <div>

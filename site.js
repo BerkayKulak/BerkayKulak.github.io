@@ -102,3 +102,109 @@ window.addEventListener("afterprint", () => {
   jobs.forEach((x, i) => (x.open = old[i]));
   syncJobs();
 });
+// Keep the complete archives readable when scripts are disabled.
+(() => {
+  const normalize = (text) =>
+    text
+      .toLowerCase()
+      .normalize("NFKD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/ı/g, "i")
+      .replace(/[^a-z0-9+#]+/g, " ")
+      .trim();
+
+  function setup(root) {
+    const tr = root.dataset.bkLocale === "tr";
+    const step = 6;
+    let limit = step;
+    const read = (selector) => root.querySelector(selector);
+    const widget = read(".bk-widget");
+    const search = read("input[type=search]");
+    const selectors = [...root.querySelectorAll("[data-bk-filter]")];
+    const status = read("[role=status]");
+    const actions = read(".bk-actions");
+    const clear = read('[data-bk-action="clear"]');
+    const more = read('[data-bk-action="more"]');
+    const all = read('[data-bk-action="all"]');
+    const less = read('[data-bk-action="less"]');
+    const entries = [...read(".bk-results").children].map((row) => ({
+      row,
+      text: normalize(
+        [
+          row.querySelector("strong").textContent,
+          row.querySelector(".bk-detail").firstChild?.textContent || "",
+          row.querySelector("time")?.dateTime || "",
+          row.dataset.topic || "",
+        ].join(" "),
+      ),
+    }));
+
+    function update(focusNew = false) {
+      const query = normalize(search.value);
+      const terms = query.split(" ").filter(Boolean);
+      const active = selectors.filter((select) => select.value);
+      let found = 0;
+      let firstNew;
+      for (const { row, text } of entries) {
+        const matches =
+          active.every((el) => row.dataset[el.dataset.bkFilter] === el.value) &&
+          terms.every((term) => text.includes(term));
+        const show = matches && ++found <= limit;
+        if (focusNew && show && row.hidden && !firstNew) firstNew = row;
+        row.hidden = !show;
+      }
+      const shown = Math.min(limit, found);
+      status.textContent =
+        found === 0
+          ? tr
+            ? "Sonuç bulunamadı."
+            : "No results found."
+          : tr
+            ? found + " sonuçtan " + shown + " tanesi gösteriliyor"
+            : "Showing " + shown + " of " + found;
+      clear.hidden = !search.value && !active.length;
+      more.hidden = shown >= found;
+      all.hidden = shown + step >= found;
+      less.hidden = shown <= step;
+      actions.hidden = more.hidden && less.hidden;
+      if (firstNew) {
+        const target = firstNew.querySelector("a") || firstNew;
+        if (target === firstNew) target.tabIndex = -1;
+        target.focus({ preventScroll: true });
+        target.scrollIntoView({ block: "nearest", behavior: "instant" });
+      }
+    }
+
+    function resetLimit() {
+      limit = step;
+      update();
+    }
+
+    search.addEventListener("input", resetLimit);
+    selectors.forEach((select) => select.addEventListener("change", resetLimit));
+    clear.addEventListener("click", () => {
+      search.value = "";
+      selectors.forEach((select) => {
+        select.value = "";
+      });
+      resetLimit();
+      search.focus({ preventScroll: true });
+    });
+    more.addEventListener("click", () => {
+      limit += step;
+      update(true);
+    });
+    all.addEventListener("click", () => {
+      limit = entries.length;
+      update(true);
+    });
+    less.addEventListener("click", () => {
+      resetLimit();
+      search.focus({ preventScroll: true });
+      root.scrollIntoView({ block: "start", behavior: "instant" });
+    });
+    update();
+    widget.hidden = false;
+  }
+  document.querySelectorAll(".bk-archive").forEach(setup);
+})();
