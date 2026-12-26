@@ -47,6 +47,8 @@
           "REST APIs",
           "React",
           "Retrieval-augmented generation",
+          "ChromaDB",
+          "n8n",
           "Context engineering",
           "Prompt engineering"
         ]
@@ -584,18 +586,18 @@
           <div class="overline">Ford Otosan · MEGA AI · CORTEX</div>
           <h3>Bir fiyat farkının kaynağı nasıl bulunur?</h3>
           <p>
-            Satın alma ekipleri bir fiyat farkını değerlendirirken önce farkın hangi kayıtlara dayandığını
-            görmek istiyor. Toplu işler, n8n akışları ve Azure AI Foundry arasında veri akışını yöneten .NET
-            altyapısının tasarımına liderlik ettim. Sistem, ekiplerin farkları doğrulamasına, yapay zekâ ile
-            yorumlamasına ve kaynak veriyi standartlaştırmasına yardımcı oluyor.
+            Satın alma ekiplerinin bir fiyat farkını değerlendirebilmesi için önce hangi kayıtların bu farkı
+            açıkladığını görmesi gerekiyor. CORTEX’in tasarımına liderlik ettim. .NET toplu işlemlerini n8n iş
+            akışlarına bağladım ve ilgili kayıtları bulmak için ChromaDB kullandım. Ekipler kaynak kayıtları
+            kontrol edebiliyor, yapay zekânın yorumunu inceleyebiliyor ve verileri standartlaştırabiliyor.
           </p>
           <ol class="ai-flow">
             <li>
               <span class="stage">01</span>
               <h4>Bağlam mühendisliği</h4>
               <p>
-                Vektör aramasıyla ilgili kaynak kayıtlarını getiriyorum. RAG akışı, seçilen kayıtları her model
-                çağrısında bağlam olarak iletiyor.
+                Fiyat farkıyla ilişkili kayıtları ChromaDB’de vektör aramasıyla buluyorum. RAG akışı bu
+                kayıtları modele bağlam olarak iletiyor.
               </p>
             </li>
             <li>
@@ -624,19 +626,34 @@
           <div>
             <h3>Kodlama ajanları ve tekrar kullanılabilir beceriler</h3>
             <p>
-              Kodlama, test ve doğrulama için tekrar kullanılabilir ajan becerileri tasarlıyorum. Her aşamada
-              istemi ve ilgili kod bağlamını düzenliyor, ajanın incelemeye sunacağı çıktıyı tanımlıyorum.
-              Ajanları paralel çalıştırıyorum. Codex ve GitHub Copilot ile .NET testleri üretip SonarQube ve
-              Checkmarx bulgularını gideriyorum. Bu süreçlerde Cursor ve DeepSeek’i de değerlendirdim.
+              Prompt optimizasyonu için açık kaynak projelerdeki örnekleri inceliyorum. Bir ajanın belirli bir
+              görev için hangi kod parçalarına ihtiyaç duyduğunu seçerken
+              <a
+                class="inline-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+                >Anthropic’in bağlam mühendisliği rehberinden</a
+              >
+              yararlanıyorum.
+            </p>
+            <p>
+              Bu yaklaşımı kodlama, test ve doğrulama için yeniden kullanılabilir ajan becerilerine
+              dönüştürüyorum. Örneğin .NET birim testlerinde kontrol edilecek davranışı tanımlıyor, ilgili kodu
+              ajana veriyor ve üretilen testleri inceliyorum.
             </p>
           </div>
           <div>
             <h3>Mühendislik ekipleri için otomasyon</h3>
             <p>
-              Power Automate ile gelen e-postaları yapay zekâ kullanarak analiz eden ve Microsoft Teams’e
-              bildirim gönderen akışlar geliştirdim. Canlı ortam sorunlarının takibini otomatikleştirdim.
-              Playwright ve GitHub Copilot SDK ile iş analizi toplantılarının notlarını Confluence sayfalarına
-              dönüştürdüm.
+              Kodlama ajanlarını paralel çalıştırıyorum. Codex ve GitHub Copilot ile .NET testleri oluşturuyor,
+              SonarQube ve Checkmarx bulgularını gideriyorum. Bu görevler için Cursor ve DeepSeek’i de
+              değerlendirdim.
+            </p>
+            <p>
+              Gelen e-postaları yapay zekâ ile analiz edip Microsoft Teams’e bildirim gönderen Power Automate
+              akışları geliştirdim. Canlı ortam sorunlarının takibini otomatikleştirdim. Playwright ve GitHub
+              Copilot SDK ile iş analizi toplantılarının notlarını Confluence sayfalarına dönüştürdüm.
             </p>
           </div>
         </div>
@@ -758,18 +775,16 @@
               <div class="overline">Ford Otosan · MEGA AI</div>
               <h3>Toplu fiyat işleminden doğrulanabilir yanıta</h3>
               <p>
-                Toplu fiyat işlemleri için .NET servislerinin n8n akışlarıyla nasıl veri alışverişi yapacağını
-                tasarladım. Backend, toplu işlemler ve Azure AI Foundry çağrılarını koordine ediyor. İş
-                birimleri fiyat farklarını inceleyip kayıtları standartlaştırabiliyor.
+                .NET toplu işlemleri ile n8n akışları arasındaki servis sözleşmelerini tanımladım. Her fiyat
+                farkı için modelin açıklamasına dayanak olacak kaynak kayıtları ChromaDB üzerinden getiren bir
+                RAG akışı geliştirdim.
               </p>
               <p>
                 Ekibin fiyat farkı açıklamasını doğrulayabilmesi için vektör aramasını çıktı doğrulama
                 adımlarıyla birleştirdim. Model çağrılarına denetim kaydı ekledim.
                 <a class="inline-link" href="#ai">CORTEX akışını incele</a>
               </p>
-              <div class="tags">
-                <span>.NET</span><span>n8n</span><span>Azure AI Foundry</span><span>RAG</span>
-              </div>
+              <div class="tags"><span>.NET</span><span>n8n</span><span>ChromaDB</span><span>RAG</span></div>
             </article>
             <article class="project" id="project-3" aria-labelledby="link-3">
               <div class="overline">Yazılım geliştirme</div>
@@ -959,8 +974,8 @@
           <div>
             <h3>Yapay zekâ ve otomasyon</h3>
             <p>
-              Azure AI Foundry, n8n, RAG, LLM orchestration, vector search, prompt engineering, context
-              engineering, Codex, GitHub Copilot, Cursor, DeepSeek, Antigravity, ChatGPT, Power Automate
+              ChromaDB, n8n, RAG, LLM orchestration, vector search, prompt engineering, context engineering,
+              Codex, GitHub Copilot, Cursor, DeepSeek, Antigravity, ChatGPT, Power Automate
             </p>
           </div>
           <div>

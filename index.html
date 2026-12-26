@@ -47,6 +47,8 @@
           "REST APIs",
           "React",
           "Retrieval-augmented generation",
+          "ChromaDB",
+          "n8n",
           "Context engineering",
           "Prompt engineering"
         ]
@@ -579,17 +581,18 @@
           <div class="overline">Ford Otosan · MEGA AI · CORTEX</div>
           <h3>What explains a price difference?</h3>
           <p>
-            Procurement teams need to see which records support a price difference before acting on it. I led
-            the design of a .NET backend that connects batch jobs, n8n workflows and Azure AI Foundry. The
-            system helps teams verify discrepancies, interpret them with AI and normalize the data behind them.
+            When a price changes, procurement teams need to know which records explain the difference. I led the
+            design of CORTEX, connecting .NET batch jobs to n8n workflows and using ChromaDB to retrieve
+            relevant records. Teams can check the evidence, review the AI explanation and normalize the
+            underlying data.
           </p>
           <ol class="ai-flow">
             <li>
               <span class="stage">01</span>
               <h4>Context engineering</h4>
               <p>
-                I use vector search to retrieve relevant source records. The RAG pipeline supplies those records
-                as context for each model call.
+                I use vector search in ChromaDB to find records relevant to the price difference. The RAG
+                pipeline passes those records to the model as context.
               </p>
             </li>
             <li>
@@ -618,18 +621,32 @@
           <div>
             <h3>Coding agents and reusable skills</h3>
             <p>
-              I design reusable skills for implementation, testing and validation. For each stage I refine the
-              prompt, select relevant code context and specify what the agent should return for review. I run
-              agents in parallel and use Codex and GitHub Copilot to generate .NET tests and resolve SonarQube
-              and Checkmarx findings. I have also evaluated Cursor and DeepSeek in these workflows.
+              I study open-source projects to see how other developers optimize prompts. I apply
+              <a
+                class="inline-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+                >Anthropic’s context engineering guidance</a
+              >
+              when deciding which parts of the code an agent needs for each task.
+            </p>
+            <p>
+              I turn those decisions into reusable skills for implementation, testing and validation. For .NET
+              unit tests, I specify the behavior to check, provide the relevant code and review the generated
+              tests.
             </p>
           </div>
           <div>
             <h3>Automation for engineering teams</h3>
             <p>
-              I built Power Automate workflows that use AI to analyze incoming email and notify teams in
-              Microsoft Teams. I also automated production issue tracking. For documentation, I used Playwright
-              and the GitHub Copilot SDK to turn refinement notes into Confluence pages.
+              I run coding agents in parallel. I use Codex and GitHub Copilot to generate .NET tests and address
+              SonarQube and Checkmarx findings. I also evaluated Cursor and DeepSeek for these tasks.
+            </p>
+            <p>
+              I built Power Automate workflows that analyze incoming email with AI and send alerts to Microsoft
+              Teams. I also automated production issue tracking and used Playwright with the GitHub Copilot SDK
+              to turn refinement notes into Confluence pages.
             </p>
           </div>
         </div>
@@ -750,18 +767,16 @@
               <div class="overline">Ford Otosan · MEGA AI</div>
               <h3>From a pricing batch to a verifiable answer</h3>
               <p>
-                I designed how .NET services exchange information with n8n workflows. The backend coordinates
-                batch processing and model calls in Azure AI Foundry so business users can review price
-                differences and normalize records.
+                I defined the service contracts between .NET batch jobs and n8n workflows. For each price
+                discrepancy, the retrieval pipeline uses ChromaDB to find the source records that inform the
+                model’s explanation.
               </p>
               <p>
                 A price explanation is useful only if the team can check it. I connected vector search with
                 output validation and kept an audit trail for model calls.
                 <a class="inline-link" href="#ai">Explore the CORTEX workflow</a>
               </p>
-              <div class="tags">
-                <span>.NET</span><span>n8n</span><span>Azure AI Foundry</span><span>RAG</span>
-              </div>
+              <div class="tags"><span>.NET</span><span>n8n</span><span>ChromaDB</span><span>RAG</span></div>
             </article>
             <article class="project" id="project-3" aria-labelledby="link-3">
               <div class="overline">Engineering practice</div>
@@ -949,8 +964,8 @@
           <div>
             <h3>AI & automation</h3>
             <p>
-              Azure AI Foundry, n8n, RAG, LLM orchestration, vector search, prompt engineering, context
-              engineering, Codex, GitHub Copilot, Cursor, DeepSeek, Antigravity, ChatGPT, Power Automate
+              ChromaDB, n8n, RAG, LLM orchestration, vector search, prompt engineering, context engineering,
+              Codex, GitHub Copilot, Cursor, DeepSeek, Antigravity, ChatGPT, Power Automate
             </p>
           </div>
           <div>
